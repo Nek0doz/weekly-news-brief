@@ -1,0 +1,195 @@
+{
+  "period": "weekly",
+  "date": "2026-11-21",
+  "generated_at": "2026-11-21T14:13:07+00:00",
+  "sections": [
+    {
+      "name": "世界新闻",
+      "items": [
+        {
+          "summary": "中美俄在深圳发表联合声明，重申核战争打不赢也打不得，并同意就降低核风险和防止核扩散开展对话；声明未公布具体核裁军安排或时间表。",
+          "source": "Yonhap · 2026-11-19 20:45:00+09:00",
+          "url": "https://en.yna.co.kr/view/AEN20261119001357315",
+          "published_at": "2026-11-19T20:45:00+09:00"
+        },
+        {
+          "summary": "波兰政府称，两枚俄罗斯导弹和一架喷气式无人机在俄军袭击乌克兰期间落入波兰境内，未报告人员伤亡或基础设施损坏。总理图斯克认为这像是蓄意挑衅，但动机属于波方判断。",
+          "source": "Polish Radio · 2026-11-20 15:00:00+01:00",
+          "url": "https://www.polskieradio.pl/395/7784/Artykul/3755261,polish-pm-accuses-russia-of-intentional-provocation-after-airspace-breaches",
+          "published_at": "2026-11-20T15:00:00+01:00"
+        },
+        {
+          "summary": "国际法院以 9 票对 6 票裁定缅甸对罗兴亚人实施了种族灭绝。这是关于缅甸国家责任的判决，不是对个人作出的刑事定罪。",
+          "source": "国际法院（ICJ）判决摘要 · 2026-11-19（UTC+01:00，仅标日期）",
+          "url": "https://www.refworld.org/sites/default/files/2026-11/178-20261119-sum-01-00-en.pdf",
+          "published_at": "2026-11-19",
+          "published_timezone": "+01:00"
+        },
+        {
+          "summary": "据美联社 21 日凌晨报道，土耳其安塔利亚 COP31 气候谈判超过周五原定期限，仍未达成最终协议；草案未提及化石燃料，引发部分国家和环保团体批评。",
+          "source": "Associated Press · 2026-11-21 02:09:00+00:00",
+          "url": "https://apnews.com/article/b54eebcade92e5ee4c513b9a5b2192a7",
+          "published_at": "2026-11-21T02:09:00+00:00"
+        }
+      ]
+    },
+    {
+      "name": "美国新闻",
+      "items": [
+        {
+          "summary": "美国疾控中心确认，美国已失去麻疹消除资格，并表示将扩大 MMR 疫苗接种可及性、加强监测和疫情应对；宾夕法尼亚州和纽约州已请求联邦流行病学援助。",
+          "source": "CDC · 2026-11-17（UTC-05:00，仅标日期）",
+          "url": "https://www.cdc.gov/media/releases/2026/loss-of-usmeasles-elimination-status.html",
+          "published_at": "2026-11-17",
+          "published_timezone": "-05:00"
+        },
+        {
+          "summary": "美国商务部工业与安全局发布临时最终规则，将先进人工智能芯片及服务器的远程访问纳入管制，以堵住利用第三国数据中心绕开出口限制的路径。措施针对受控先进计算技术，并非全面禁止云服务。",
+          "source": "BIS · 2026-11-16（UTC-05:00，仅标日期）",
+          "url": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+          "published_at": "2026-11-16",
+          "published_timezone": "-05:00"
+        },
+        {
+          "summary": "美联储 18 日公布的 10 月会议纪要显示，几乎所有与会者认为，在其基准经济展望下，未来数月进一步加息可能合适；政策路径仍取决于后续数据，纪要并不等于已作出 12 月利率决定。",
+          "source": "Federal Reserve · 2026-11-18 14:00:00-05:00",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
+          "published_at": "2026-11-18T14:00:00-05:00"
+        },
+        {
+          "summary": "美股 20 日大幅下跌，标普 500 指数跌约 3.7%，较此前高点回落超过 10%，进入通常所说的调整区间；纳斯达克综合指数跌约 5.3%，抹去年内涨幅，人工智能相关股票领跌。",
+          "source": "Associated Press · 2026-11-20 21:30:16+00:00",
+          "url": "https://apnews.com/article/c10b797a17c2acf37924d834efebe135",
+          "published_at": "2026-11-20T21:30:16+00:00"
+        }
+      ]
+    },
+    {
+      "name": "宾夕法尼亚州新闻",
+      "items": [
+        {
+          "summary": "宾州庆祝 Pennsylvanian 第二班每日往返列车开行，使匹兹堡经哈里斯堡、费城往返纽约的服务从每日一班增至两班，为跨州出行增加选择。",
+          "source": "Pennsylvania Governor’s Office · 2026-11-18（UTC-05:00，仅标日期）",
+          "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/gov--shapiro-celebrates-journey-of-2nd-daily-train-between-pitts",
+          "published_at": "2026-11-18",
+          "published_timezone": "-05:00"
+        },
+        {
+          "summary": "宾州宣布通过 Manufacturing PA 培训项目发放约 266.8 万美元、共 19 笔资助，覆盖 16 个县，用于学校和培训机构的制造业及技能工种培训，帮助学生和成人获得实操技能。",
+          "source": "Pennsylvania DCED · 2026-11-20（UTC-05:00，仅标日期）",
+          "url": "https://dced.pa.gov/newsroom/strengthening-our-workforce-shapiro-administration-invests-more-than-2-6-million-to-prepare-pennsylvanians-for-skilled-trades-and-manufacturing-careers/",
+          "published_at": "2026-11-20",
+          "published_timezone": "-05:00"
+        },
+        {
+          "summary": "区域电网运营商 PJM 成员就治理规则提案投票后，州长 Shapiro 批评其会强化能源企业控制、未充分保障消费者发言权，并表示将与两党州长推动改革。上述影响是州长的评价，本次消息不代表居民电价已调整。",
+          "source": "Pennsylvania Governor’s Office · 2026-11-18（UTC-05:00，仅标日期）",
+          "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/gov--shapiro-statement-on-vote-by-pjm-members",
+          "published_at": "2026-11-18",
+          "published_timezone": "-05:00"
+        }
+      ]
+    },
+    {
+      "name": "State College 新闻",
+      "items": [
+        {
+          "summary": "Centre County 的 I-99 公路 Bellefonte／Zion／Route 550 附近计划于 11 月 23 日切换至临时单车道路段；若天气不佳，将延至 24 日。相关安排预计延续至 2027 年施工季，驾驶者应留意车道和出口指引。",
+          "source": "StateCollege.com · 2026-11-20 16:06:00-05:00",
+          "url": "https://www.statecollege.com/articles/local-news/traffic-switch-set-for-i-99-in-centre-county/",
+          "published_at": "2026-11-20T16:06:00-05:00"
+        },
+        {
+          "summary": "State College 的 Parkway 交通缓行项目拟利用已获的 40 万美元州资助，为 Corl Street 至 University Drive 约两英里的 Westerly／Easterly Parkway 开展研究、设计及审批。规划工作预计在 2027—2028 年进行，实际施工仍需另筹资金。",
+          "source": "StateCollege.com · 2026-11-21 03:00:00-05:00",
+          "url": "https://www.statecollege.com/articles/local-news/boosted-by-400k-state-grant-state-college-plans-parkway-traffic-calming-project/",
+          "published_at": "2026-11-21T03:00:00-05:00"
+        },
+        {
+          "summary": "Bellefonte 的 Talleyrand 公园演出舞台已开工，组织者计划于 2027 年 5 月底投入使用、6 月 13 日举办首场音乐会，并安排免费公共演出。以上为项目目标时间，后续仍取决于施工进度。",
+          "source": "StateCollege.com · 2026-11-20 18:08:00-05:00",
+          "url": "https://www.statecollege.com/articles/local-news/organizers-planning-june-debut-for-stage-at-talleyrand-in-bellefonte/",
+          "published_at": "2026-11-20T18:08:00-05:00"
+        }
+      ]
+    },
+    {
+      "name": "中国新闻",
+      "items": [
+        {
+          "summary": "国家统计局公布，10 月规模以上工业增加值同比增长 4.8%，社会消费品零售总额同比增长 0.4%，工业和消费增速呈现差异；全国城镇调查失业率为 5.1%，较上月下降 0.1 个百分点。",
+          "source": "国家统计局 · 2026-11-16 10:00:00+08:00",
+          "url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261116_1965844.html",
+          "published_at": "2026-11-16T10:00:00+08:00"
+        },
+        {
+          "summary": "11 月贷款市场报价利率（LPR）维持不变：1 年期为 3.0%，5 年期以上为 3.5%。本月报价未调整，不代表未来月份的利率路径已经确定。",
+          "source": "每日经济新闻 · 2026-11-20 16:27:51+08:00",
+          "url": "https://www.nbd.com.cn/articles/2026-11-20/4653815.html",
+          "published_at": "2026-11-20T16:27:51+08:00"
+        },
+        {
+          "summary": "中国商务部宣布，中韩自贸协定第二阶段谈判实质性完成，涉及服务贸易、投资和金融等领域开放。双方仍需完成技术性文本审校、翻译和法律审核后正式签署，相关安排尚未生效。",
+          "source": "中国商务部 · 2026-11-18 23:02:00+08:00",
+          "url": "https://www.mofcom.gov.cn/xwfb/sjfzrfb/art/2026/art_3ff6671ca1814144ba9daa22e344fcc9.html",
+          "published_at": "2026-11-18T23:02:00+08:00"
+        },
+        {
+          "summary": "中国与印度尼西亚签署谅解备忘录，启动双边全面经济伙伴关系协定谈判，拟在中国—东盟自贸协定和 RCEP 基础上进一步扩大合作。此次是谈判启动，尚非协定达成或生效。",
+          "source": "中国商务部 · 2026-11-20 16:16:00+08:00",
+          "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_cedc7b0c23a74f3fa49b23829635476e.html",
+          "published_at": "2026-11-20T16:16:00+08:00"
+        }
+      ]
+    },
+    {
+      "name": "深圳新闻",
+      "items": [
+        {
+          "summary": "前海博物馆在前湾开放，首批四个展览免费向公众提供参观；观众可通过微信小程序提前七天预约，每天 17 时放出新名额。其中中国国家博物馆十件珍贵藏品的展出将持续至 2027 年 1 月 3 日。",
+          "source": "Shenzhen Daily · 2026-11-20 08:53:00+08:00",
+          "url": "https://www.szdaily.com/content/2026-11/20/content_32219079.htm",
+          "published_at": "2026-11-20T08:53:00+08:00"
+        },
+        {
+          "summary": "新一期 TOP500 超级计算机榜单公布，国家超级计算深圳中心的 LineShine 以 HPL 测试约 2.198 ExaFLOPS 的成绩保持第一，并在 HPCG 测试中取得约 22 PetaFLOPS。排名对应特定基准测试，不等于所有实际任务的性能比较。",
+          "source": "中国新闻网英文版（ECNS） · 2026-11-17 16:35:44+08:00",
+          "url": "https://www.ecns.cn/cns-wire/2026-11-17/detail-ihfneuqn7424773.shtml",
+          "published_at": "2026-11-17T16:35:44+08:00"
+        }
+      ]
+    },
+    {
+      "name": "CS2 游戏资讯",
+      "items": [
+        {
+          "summary": "Valve 更新加入重制后的 Cobblestone，可在休闲、竞技、搭档、回防和死斗模式游玩；此次公告没有将其加入 Premier 现役地图池。同次更新上线 Major 中心、通行证及 Pick’Em 竞猜。",
+          "source": "Valve / Steam · 2026-11-17（UTC-08:00，仅标日期）",
+          "url": "https://steamcommunity.com/games/CSGO/announcements/detail/687522235410286588",
+          "published_at": "2026-11-17",
+          "published_timezone": "-08:00"
+        },
+        {
+          "summary": "Valve 后续补丁修复 Cobblestone 的部分可行走边缘、天空盒和音效问题，以及 Inferno 的投掷物漏洞和 AWP 换弹动画问题；同时优化极高画质下烟雾内地面燃烧贴花的处理。",
+          "source": "Valve / Steam · 2026-11-18（UTC-08:00，仅标日期）",
+          "url": "https://steamcommunity.com/ogg/730/announcements/detail/694278269818634560",
+          "published_at": "2026-11-18",
+          "published_timezone": "-08:00"
+        },
+        {
+          "summary": "FURIA 在香港 BLAST Premier Rivals 决赛以 3∶0 击败 Spirit，连续两届夺得这项香港赛事冠军；KSCERATO 获评赛事最有价值选手。",
+          "source": "BLAST / PR Newswire · 2026-11-15 23:12:00+08:00",
+          "url": "https://www.prnewswire.com/apac/news-releases/furia-crowned-back-to-back-blast-premier-rivals-hong-kong-champions-as-30-000-fans-celebrate-world-class-counter-strike-302939729.html",
+          "published_at": "2026-11-15T23:12:00+08:00"
+        },
+        {
+          "summary": "Vitality 宣布将在本届 ESEA Advanced 赛季结束后关闭 CS2 青训项目，称其长期运营可行性不足。该决定针对青训队，并非解散主力阵容。",
+          "source": "ESPORTNOW · 2026-11-19（UTC+02:00，仅标日期）",
+          "url": "https://esportnow.com/news/counter-strike-2/team-vitality-academy-closure/",
+          "published_at": "2026-11-19",
+          "published_timezone": "+02:00"
+        }
+      ]
+    }
+  ]
+}
