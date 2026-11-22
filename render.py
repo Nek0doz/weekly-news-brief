@@ -184,7 +184,7 @@ def main():
     args = parser.parse_args()
     files = sorted(Path(args.input_dir).glob('????-??-??.json'))
     if not files:
-        raise ValueError('No daily digest has been supplied')
+        raise ValueError('No digest has been supplied')
     out = Path(args.output_dir)
     out.mkdir(parents=True, exist_ok=True)
     for path in files:
@@ -196,7 +196,7 @@ def main():
         (out / (path.stem + '.html')).write_text(page, encoding='utf-8')
     (out / 'index.html').write_text(page, encoding='utf-8')
     (out / '.nojekyll').touch()
-    print('Validated and rendered', len(files), 'daily digest(s)')
+    print('Validated and rendered', len(files), 'digest(s)')
 
 
 if __name__ == '__main__':

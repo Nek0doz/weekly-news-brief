@@ -1,4 +1,4 @@
-name: Publish daily news and notify WeChat
+name: Publish weekly news and notify WeChat
 on:
   push:
     branches: [main]
@@ -12,7 +12,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: daily-news-publish
+  group: news-publish
   cancel-in-progress: false
 jobs:
   build:
