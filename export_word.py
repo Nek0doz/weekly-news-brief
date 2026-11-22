@@ -4,7 +4,16 @@ from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.opc.constants import RELATIONSHIP_TYPE as RT
 from docx.shared import Cm, Pt, RGBColor
-from render import validate
+from render import is_v2, source_label, validate
+
+
+def labelled(doc, label, text):
+    para = doc.add_paragraph()
+    para.paragraph_format.keep_with_next = True
+    para.paragraph_format.space_after = Pt(2)
+    tag = para.add_run(label); tag.bold = True; tag.font.color.rgb = RGBColor(0x00, 0x6D, 0x70)
+    para.add_run(text)
+    return para
 
 
 def add_source_link(paragraph, label, url):
@@ -45,16 +54,30 @@ def save_docx(data, path):
     doc.add_paragraph(title, 'Title')
     doc.add_paragraph(f'{day.isoformat()}  纽约日期  共 {total} 条精选', 'Subtitle')
     doc.add_paragraph(f'本简报汇集生成前{window}内筛选的新闻。外语报道以中文简要译述，点击来源可阅读原始报道。')
+    v2 = is_v2(data)
+    if v2:
+        doc.add_heading('本周要点', level=1)
+        for point in data['highlights']:
+            doc.add_paragraph(point, 'List Number')
     for block in data['sections']:
         doc.add_heading(block['name'], level=1)
         for item in block['items']:
+            if v2:
+                head = doc.add_paragraph()
+                head.paragraph_format.keep_with_next = True
+                head.paragraph_format.space_after = Pt(2)
+                run = head.add_run(item['title']); run.bold = True; run.font.size = Pt(12)
             summary = doc.add_paragraph(item['summary'])
             summary.paragraph_format.keep_with_next = True
             summary.paragraph_format.keep_together = True
+            if v2:
+                labelled(doc, '为什么重要：', item['why_it_matters'])
+                if item.get('next'):
+                    labelled(doc, '接下来：', item['next'])
             source = doc.add_paragraph()
             source.paragraph_format.space_after = Pt(10)
             source.paragraph_format.keep_together = True
-            add_source_link(source, item['source'] + ' 阅读原文', item['url'])
+            add_source_link(source, source_label(data, item) + ' 阅读原文', item['url'])
         if block.get('note'):
             doc.add_paragraph(block['note'])
     doc.add_paragraph('概要由 AI 根据所列来源整理，详情以原文为准。')

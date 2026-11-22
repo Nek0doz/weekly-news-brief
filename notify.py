@@ -22,17 +22,29 @@ def request_json(url, payload=None):
         raise RuntimeError('Request failed; delivery may be uncertain. Check WeChat before retrying.') from None
 
 
+def shorten(text, limit):
+    text = text.strip()
+    return text if len(text) <= limit else text[:limit - 1] + '…'
+
+
 def build_payload(data, page_base, openid, template_id):
     day, total = validate(data)
     edition = '周报' if data.get('period') == 'weekly' else '日报'
+    summary = f'{len(data["sections"])} 个新闻板块，共 {total} 条精选'
+    remark = f'点击直接下载 Word {edition}；若微信拦截，请在浏览器中打开'
+    if data.get('format') == 2:
+        # Template keyword values may be capped at 20 characters, so the headline is shortened
+        # and the full top-three list goes into the remark field.
+        summary = shorten(data['highlights'][0], 20)
+        remark = '；'.join(shorten(p, 28) for p in data['highlights'][:3]) + f'（共 {total} 条，点击下载 Word {edition}）'
     return {
         'touser': openid,
         'template_id': template_id,
         'url': page_base.rstrip('/') + '/' + day.isoformat() + '.docx',
         'data': {
             'date': {'value': day.isoformat()},
-            'summary': {'value': f'{len(data["sections"])} 个新闻板块，共 {total} 条精选'},
-            'remark': {'value': f'点击直接下载 Word {edition}；若微信拦截，请在浏览器中打开'},
+            'summary': {'value': summary},
+            'remark': {'value': remark},
         },
     }
 
