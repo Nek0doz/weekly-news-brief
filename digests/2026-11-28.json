@@ -1,0 +1,297 @@
+{
+  "format": 2,
+  "period": "weekly",
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28T09:05:26-05:00",
+  "highlights": [
+    "宾州麻疹累计1638例，Centre County首报相关死亡",
+    "美国拟对中国、欧盟等14个经济体加征关税",
+    "CATA明年1月维持完整公交班表",
+    "神舟二十四号抵达天宫，空间站迎来首位外籍航天员",
+    "COP31闭幕，近200国代表未就大会总决议达成共识"
+  ],
+  "sections": [
+    {
+      "name": "世界新闻",
+      "items": [
+        {
+          "title": "COP31闭幕未通过气候总协议",
+          "summary": "第31届联合国气候大会11月22日在土耳其安塔利亚闭幕。近200个国家的代表在气候资金、适应和公正转型等专项议题上达成决定，但未能就大会主席牵头拟定的总决议达成共识。",
+          "why_it_matters": "大会将公正转型工作计划延长3年，各国可继续协商怎样帮助能源转型中的工人和社区。",
+          "source": "联合国气候变化框架公约秘书处",
+          "url": "https://unfccc.int/news/cop31-delivers-important-progress-across-negotiations-and-action-agenda-advancing-implementation-but",
+          "published_at": "2026-11-23",
+          "published_timezone": "+03:00",
+          "next": "公正转型机制预计在下届COP32获进一步落实。"
+        },
+        {
+          "title": "美军在阿曼湾击停一艘商船",
+          "summary": "美国中央司令部11月27日通报，美军前一天在阿曼湾击停从伊朗阿巴斯港出发的帕劳籍货船Pacific Archer，称其试图穿越封锁。船员无人受伤，美方称已要求158艘商船改道，并使6艘船失去航行能力。",
+          "why_it_matters": "从伊朗港口出发的商船面临改道或被拦截的风险，影响经阿曼湾和霍尔木兹海峡的运输安排。",
+          "source": "美国中央司令部",
+          "url": "https://www.dvidshub.net/news/580348/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran",
+          "published_at": "2026-11-27T11:14:00-05:00"
+        },
+        {
+          "title": "加拿大最高法院维持魁北克宗教标志禁令",
+          "summary": "加拿大最高法院11月27日维持魁北克第21号法案的大部分规定，同时裁定该法要求省议员工作时露出面部的规定侵犯《加拿大权利与自由宪章》保障的民主权利。",
+          "why_it_matters": "魁北克公立学校教师、警察等受该法约束的人员，工作时仍不得佩戴头巾、十字架等宗教标志。",
+          "source": "加拿大最高法院",
+          "url": "https://scc-csc.gc.ca/pdf/cb/2026/41231-fra.pdf",
+          "published_at": "2026-11-27",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "印尼万丹省糖果厂火灾搜救延长3天",
+          "summary": "印尼万丹省西坎德一座糖果厂起火后，联合搜救队11月27日决定再搜3天，寻找3名失踪工人。第7天的搜救有142人参与，覆盖约2000平方米。",
+          "why_it_matters": "搜救队将尝试进入此前无法抵达的区域，塞朗县政府也将检查工厂是否遵守职业安全要求。",
+          "source": "ANTARA",
+          "url": "https://www.antaranews.com/berita/5883823/operasi-sar-korban-kebakaran-pabrik-di-cikande-diperpanjang-tiga-hari",
+          "published_at": "2026-11-27T22:17:00+07:00",
+          "next": "新一轮搜救自11月28日起持续3天。"
+        }
+      ]
+    },
+    {
+      "name": "美国新闻",
+      "items": [
+        {
+          "title": "美国拟对14个经济体加征关税",
+          "summary": "美国贸易代表办公室11月25日公布301调查结论，拟对中国、欧盟、日本等14个经济体的进口商品加征关税。中国商品按类别分别适用最高20%或10%的拟议税率，部分商品列入豁免清单。",
+          "why_it_matters": "从这些经济体采购货物的美国进口商可按拟议清单核对商品，评估进口成本并提交意见。",
+          "source": "美国贸易代表办公室",
+          "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+          "published_at": "2026-11-25",
+          "published_timezone": "-05:00",
+          "next": "2027年1月5日书面意见截止，1月25日开始举行听证。"
+        },
+        {
+          "title": "美国10月PCE同比涨幅升至3.8%",
+          "summary": "美国经济分析局11月25日公布，10月个人消费支出价格指数同比上涨3.8%，较9月的3.6%上升。剔除食品和能源后，核心涨幅从3.1%升至3.3%，经通胀调整后的消费支出环比基本持平。",
+          "why_it_matters": "美联储用这组数据衡量通胀。10月家庭名义支出环比增加0.3%，扣除价格变化后，消费量几乎没增长。",
+          "source": "美国经济分析局",
+          "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+          "published_at": "2026-11-25T08:30:00-05:00",
+          "next": "12月23日公布11月个人收入与支出数据。"
+        },
+        {
+          "title": "美国三季度实际GDP增速上修至4.3%",
+          "summary": "美国经济分析局11月25日把第三季度实际GDP环比年化增速从3.4%上修至4.3%，高于第二季度的2.2%。此次上修主要来自投资和居民消费的新数据。",
+          "why_it_matters": "衡量居民消费和私人固定投资的指标也由4.9%上修至5.8%，显示第三季度私人部门需求强于初估。",
+          "source": "美国经济分析局",
+          "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+          "published_at": "2026-11-25T08:30:00-05:00",
+          "next": "12月23日发布第三季度GDP第三次估算。"
+        },
+        {
+          "title": "特朗普指示司法部加快联邦死刑案件处理",
+          "summary": "美国总统特朗普11月23日签署备忘录，指示司法部依法加快联邦死刑案件的上诉及判决后程序，并将一级谋杀未成年人等3类案件列为优先争取联邦管辖及寻求死刑的对象。",
+          "why_it_matters": "符合联邦法的案件将受到司法部优先审查，检察官可依法请求法院加快处理相关程序。",
+          "source": "白宫",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/11/expeditious-enforcement-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous-crimes/",
+          "published_at": "2026-11-23",
+          "published_timezone": "-05:00"
+        }
+      ]
+    },
+    {
+      "name": "宾夕法尼亚州新闻",
+      "items": [
+        {
+          "title": "宾州麻疹病例增至1638例，累计9例相关死亡",
+          "summary": "宾州卫生部11月23日通报，今年全州46个县累计确诊1638例麻疹，较11月18日新增49例。全州累计9例麻疹相关死亡，最新一例发生在Centre County。",
+          "why_it_matters": "这是Centre County本轮疫情首例确认的相关死亡。当地居民可向医疗机构或州卫生中心查询麻疹疫苗接种服务。",
+          "source": "Pennsylvania Department of Health",
+          "url": "https://www.pa.gov/agencies/health/newsroom/pennsylvania-department-of-health-confirms-ninth-measles-associa",
+          "published_at": "2026-11-23",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "感恩节风暴致PPL供电区约5万户待复电",
+          "summary": "PPL Electric Utilities通报，感恩节风暴令其覆盖宾州29个县的供电区累计逾18.1万户断电。截至11月27日17时45分，已有近12.6万户恢复供电，约5万户仍停电。",
+          "why_it_matters": "受影响客户可查询PPL停电地图上的预计复电时间。停电满24小时的客户可凭收据申请冰块和瓶装水补偿。",
+          "source": "PPL Electric Utilities",
+          "url": "https://stories.pplelectric.com/2026/11/25/updates-on-thanksgiving-storm-restoration-efforts/",
+          "published_at": "2026-11-25",
+          "published_timezone": "-05:00",
+          "next": "PPL预计抢修持续数天，并会更新各地预计复电时间。"
+        },
+        {
+          "title": "宾州民主党拟把最低时薪提高到15美元",
+          "summary": "宾州现行最低时薪为7.25美元。候任州参议院临时议长Jay Costa对Spotlight PA说，升至15美元是下届州议会的优先事项，分阶段上调和小费岗位的工资算法仍待商定。",
+          "why_it_matters": "宾州劳工与工业部估计，若15美元标准通过，时薪低于这一标准的40多万名宾州员工会直接受益。",
+          "source": "Spotlight PA",
+          "url": "https://www.spotlightpa.org/news/2026/11/minimum-wage-increase-democratic-trifecta-pennsylvania-shapiro-capitol/",
+          "published_at": "2026-11-24",
+          "published_timezone": "-05:00",
+          "next": "州长Shapiro预计在2027年1月19日就职前收到法案。"
+        },
+        {
+          "title": "宾州准许收费公路记录用于特定失踪案",
+          "summary": "宾州州长Josh Shapiro于11月23日签署SB 1273，使其成为2026年第118号法案。车辆被列入安珀警报或高危失踪人口通报后，宾州收费公路委员会可向执法机关提供该车的通行记录。",
+          "why_it_matters": "警方寻找遭绑架儿童或有受伤风险的失踪人员时，可通过符合条件车辆的收费记录追查行驶路线。",
+          "source": "Pennsylvania Motor Truck Association",
+          "url": "https://pennsylvaniamotortruckassociationpmta.growthzoneapp.com/webcontent/Details/shapiro-signs-legislation-allowing-limited-sharing-of-turnpike-vehicle-information-370044",
+          "published_at": "2026-11-25",
+          "published_timezone": "-05:00",
+          "next": "法案在签署后60天生效。"
+        }
+      ]
+    },
+    {
+      "name": "State College 新闻",
+      "items": [
+        {
+          "title": "CATA决定明年1月维持完整公交班表",
+          "summary": "Centre Area Transportation Authority董事会11月24日宣布，2027年1月维持完整班表，搁置此前拟议的减班方案。CATA仍面临司机短缺，向合格新司机提供3000美元签约奖金。",
+          "why_it_matters": "乘公交往返Penn State和校外住处的学生可按现有班表规划，个别班次可能临时取消，出发前可查myStop。",
+          "source": "Centre Area Transportation Authority",
+          "url": "https://catabus.com/announcements/press-releases/cata-board-maintains-full-service-schedule-in-january/",
+          "published_at": "2026-11-24",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "Penn State开放秋季学期末学生停车证",
+          "summary": "Penn State交通服务部11月24日开放少量学期末停车证网上购买，包括Lot 11、Lot 82、Lot 83和West Deck。本学年剩余时间免最低学分要求，本轮住校生购买宿舍停车证不限学期资历或宿舍位置。",
+          "why_it_matters": "此前因学分或宿舍位置不符合资格的住校生可在秋季学期结束前查余量。此次出售的停车证大多仅在秋季学期有效。",
+          "source": "Penn State Transportation Services",
+          "url": "https://transportation.psu.edu/news/limited-end-semester-student-parking-permits-available",
+          "published_at": "2026-11-23",
+          "published_timezone": "-05:00",
+          "next": "春季停车证预计1月初开售，届时恢复按宿舍位置限制购买。"
+        },
+        {
+          "title": "联邦法官裁定Penn State涉毒案被告继续羁押",
+          "summary": "联邦地区法官Sean Camoni于11月24日裁定，涉及Penn State两个校外兄弟会的案件被告Agostino Abbatiello继续羁押至审理。他面临5项可卡因分销指控和1项共谋指控。",
+          "why_it_matters": "该案涉及校外的Sigma Chi和Delta Upsilon，另外13名被告的州级案件仍在Centre County法院推进。",
+          "source": "StateCollege.com",
+          "url": "https://www.statecollege.com/articles/local-news/police-crime/federal-judge-denies-pre-trial-release-for-alleged-leader-of-penn-state-frat-cocaine-trafficking-ring/",
+          "published_at": "2026-11-24T20:20:00-05:00",
+          "next": "联邦审判定于2027年1月4日在Williamsport开庭。"
+        },
+        {
+          "title": "Penn State与市镇合办12月10日可持续项目展",
+          "summary": "Penn State于11月25日公布，校方将与State College市镇在市政大楼合办秋季可持续发展成果展。展示包括与市镇合作的7个项目，涉及自行车和电动滑板车政策、市政大楼节能等。",
+          "why_it_matters": "活动免费向学生和居民开放，可现场了解市区出行相关项目，并与项目团队交流。",
+          "source": "Penn State",
+          "url": "https://www.psu.edu/news/penn-state-sustainability/story/experiential-learning-will-be-display-during-sustainability-expo",
+          "published_at": "2026-11-25",
+          "published_timezone": "-05:00",
+          "next": "12月10日17时至19时在State College市政大楼举行。"
+        }
+      ]
+    },
+    {
+      "name": "中国新闻",
+      "items": [
+        {
+          "title": "神舟二十四号把首位外籍航天员送入天宫",
+          "summary": "11月25日，神舟二十四号从酒泉发射，当天14时35分，汤洪波、武毅和巴基斯坦航天员穆罕默德·齐尚·阿里进入天宫，中国空间站首次迎来外籍航天员。",
+          "why_it_matters": "中巴载人航天合作进入在轨执行阶段，两批乘组共6人将在空间站进行轮换。",
+          "source": "中国载人航天工程网",
+          "url": "https://statistics.cmse.gov.cn/xwzx/202611/t20261125_57903.html",
+          "published_at": "2026-11-25",
+          "published_timezone": "+08:00"
+        },
+        {
+          "title": "中国前10个月规上工业企业利润增长16%",
+          "summary": "国家统计局11月27日公布，1至10月规模以上工业企业利润总额为67373.6亿元，同比增长16.0%，其中10月单月同比增长20.1%。",
+          "why_it_matters": "行业表现分化，计算机、通信和其他电子设备制造业利润同比翻番，汽车制造业利润同比下降26.0%。",
+          "source": "国家统计局",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html",
+          "published_at": "2026-11-27T09:30:00+08:00"
+        },
+        {
+          "title": "中国延长暂停部分关键材料对美出口限制",
+          "summary": "商务部11月24日公告，将2024年第46号公告第二款的暂停期延长至2027年1月27日，涉及镓、锗、锑、超硬材料及石墨两用物项对美出口的额外限制。",
+          "why_it_matters": "对美民用出口可在延长期内继续按现行许可规则办理，对美国军事用户或军事用途的出口禁令继续有效。",
+          "source": "中国商务部",
+          "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/art/2026/art_fc4036b0e6b046e0a84c5579ce09e5b0.html",
+          "published_at": "2026-11-24T15:00:00+08:00",
+          "next": "暂停期延至2027年1月27日。"
+        },
+        {
+          "title": "国务院常务会议通过安全生产隐患治理条例草案",
+          "summary": "11月27日，国务院常务会议审议通过《生产安全事故隐患排查治理条例（草案）》，要求细化重大隐患判定标准，加强重点行业隐患排查并跟踪整改。",
+          "why_it_matters": "草案将隐患判定和整改列为重点，相关企业的隐患处理将更便于监管部门追踪。",
+          "source": "新华社",
+          "url": "https://www.news.cn/politics/20261127/ee1869cebf1e48839d3d6d8e51a99ee6/c.html",
+          "published_at": "2026-11-27T12:24:37+08:00"
+        }
+      ]
+    },
+    {
+      "name": "深圳新闻",
+      "items": [
+        {
+          "title": "深圳汽车以旧换新补贴明年1月10日截止申报",
+          "summary": "深圳市商务局11月26日公布，2026年汽车报废更新和置换更新补贴最迟于2027年1月10日24时申报。补贴先到先得，资金用完即止。",
+          "why_it_matters": "今年在深圳换车的申领人需在年内取得公告要求的发票和登记等材料，逾期未申报或补正将失去补贴资格。",
+          "source": "深圳市商务局",
+          "url": "https://commerce.sz.gov.cn/xxgk/qt/tzgg_1/content/post_13081395.html",
+          "published_at": "2026-11-26T09:38:00+08:00",
+          "next": "需补正材料的，须在2027年1月20日24时前重新提交。"
+        },
+        {
+          "title": "深圳地铁15号线施工延长听海路路口封闭",
+          "summary": "深圳交警11月27日发布通告，因地铁15号线听海路站施工，通海路与听海路路口将从12月16日继续封闭至2027年12月15日。",
+          "why_it_matters": "原来经过该路口的司机，可改走航海路或周边道路。",
+          "source": "深圳市公安局交通管理局",
+          "url": "https://szjj.sz.gov.cn/ZWGK/TZGG/GGJG/content/post_13084359.html",
+          "published_at": "2026-11-27",
+          "published_timezone": "+08:00"
+        },
+        {
+          "title": "深圳11月30日起启用两个银行社保专窗",
+          "summary": "深圳市社保局11月27日公布，工商银行红围支行、平安银行中电支行的社保专窗已于25日停办，由工商银行地王支行和平安银行龙岗支行接替。",
+          "why_it_matters": "罗湖和龙岗居民可预约新设专窗，办理参保登记、社保转移接续或养老待遇申领等业务。",
+          "source": "深圳市社会保险基金管理局",
+          "url": "https://hrss.sz.gov.cn/szsi/sbjxxgk/tzgg/simtgg/content/post_13069748.html",
+          "published_at": "2026-11-27T14:36:00+08:00",
+          "next": "两个新专窗11月30日上午9时开始服务。"
+        },
+        {
+          "title": "深圳书展首次设亚太文化交流展区",
+          "summary": "第八届深圳书展11月26日在福田深圳书城中心城开幕，展出近40万种出版物及6万件文创产品。新设亚太文化交流展区，陈列近3000种海外原版读物，并展示韩国、智利、秘鲁和澳大利亚等地的特色商品。",
+          "why_it_matters": "读者可在福田主会场看进口书展、参加作家分享，也可到罗湖、南山等地的分会场。",
+          "source": "Shenzhen Daily",
+          "url": "https://www.szdaily.com/content/2026-11/27/content_32224012.htm",
+          "published_at": "2026-11-27T08:53:00+08:00",
+          "next": "书展持续至11月30日，展期安排58场文化活动。"
+        }
+      ]
+    },
+    {
+      "name": "CS2 游戏资讯",
+      "items": [
+        {
+          "title": "中国队LVG晋级新加坡Major第二阶段后两连败",
+          "summary": "Lynn Vision以3胜2负闯过新加坡Major第一阶段。11月28日第二阶段前两轮，LVG分别以9比13和1比13负于The MongolZ及Nemiga，战绩降为0胜2负。",
+          "why_it_matters": "第二阶段瑞士轮三负即出局，LVG接下来每场都必须赢才能保住晋级机会。",
+          "source": "Pley.gg",
+          "url": "https://pley.gg/cs2/pgl-major-singapore-2026-live-stage-2-day-1/",
+          "published_at": "2026-11-28",
+          "published_timezone": "+01:00"
+        },
+        {
+          "title": "Valve修复Cobblestone炸弹和投掷物问题",
+          "summary": "Valve于11月23日更新CS2，修复Cobblestone公主塔一处炸弹会被扔到够不着的位置，以及B区一处投掷物会掉出地图的位置。补丁还修正第三人称静音换弹动画的播放速度。",
+          "why_it_matters": "在Cobblestone打匹配时，炸弹和投掷物不会再从这两个已修复点位掉到无法使用的位置。",
+          "source": "Valve",
+          "url": "https://store.steampowered.com/news/app/730/view/694278269818635488",
+          "published_at": "2026-11-23",
+          "published_timezone": "-08:00"
+        },
+        {
+          "title": "天禄让前RA选手L1haNg入队试训",
+          "summary": "天禄11月27日宣布，前Rare Atom步枪手L1haNg加入CS2分部试训，填补Moseyuh转入替补后留下的空位。L1haNg此前参加过上海和布达佩斯两届Major。",
+          "why_it_matters": "天禄正在测试新的第五人组合，上海极限之地是俱乐部公布的下一站比赛。",
+          "source": "HLTV",
+          "url": "https://www.hltv.org/news/46066/l1hang-joins-tyloo-on-trial",
+          "published_at": "2026-11-27T05:20:00+01:00",
+          "next": "12月16日至20日，上海举行极限之地亚洲公开赛。"
+        }
+      ]
+    }
+  ]
+}
