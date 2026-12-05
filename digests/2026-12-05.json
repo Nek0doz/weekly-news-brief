@@ -1,0 +1,309 @@
+{
+  "format": 2,
+  "period": "weekly",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T09:07:01-05:00",
+  "highlights": [
+    "留学生现行D/S停留安排继续适用，参院未推进撤销新规的决议",
+    "Bellefonte附近I-80东向12月7日起改道",
+    "美国11月非农就业净减6000个，失业率为4.0%",
+    "福建福鼎隧道货车起火，26人遇难、10人受伤",
+    "世界气象组织预计超强厄尔尼诺持续至明年3月"
+  ],
+  "sections": [
+    {
+      "name": "世界新闻",
+      "items": [
+        {
+          "title": "欧盟与乌克兰等敦促俄方确定谈判日期",
+          "summary": "12月4日，法国、德国、意大利、波兰、英国的国家安全顾问与乌克兰、欧盟、北约代表同美方举行线上会谈。各方随后发表声明，呼吁俄罗斯确定日期，尽快启动俄乌和欧美特使参与的会谈。",
+          "why_it_matters": "乌克兰战后的安全保障被列为全面解决方案的一环，特使会谈的日期仍待俄方同意。",
+          "source": "欧洲理事会",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/",
+          "published_at": "2026-12-04T23:05:00+01:00"
+        },
+        {
+          "title": "世界气象组织预计超强厄尔尼诺持续至明年3月",
+          "summary": "世界气象组织12月3日在日内瓦发布预报，这轮厄尔尼诺是1950年以来最强的一次，延续至2027年3月的概率接近100%。今冬赤道太平洋中东部海温预计平均偏高3.6°C。",
+          "why_it_matters": "东非部分地区今冬更易出现暴雨和洪水，东南亚部分地区可能更热、降雨偏少，农业和用水面临压力。",
+          "source": "世界气象组织",
+          "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027",
+          "published_at": "2026-12-03",
+          "published_timezone": "+01:00"
+        },
+        {
+          "title": "西班牙人民党在大选中获最多议席",
+          "summary": "西班牙11月29日提前举行大选。按选举夜计票，费霍领导的人民党拿下众议院350席中的132席，Vox获52席，两党合计184席，超过首轮首相任命投票所需的176票。",
+          "why_it_matters": "人民党单独未过半，Vox能否支持费霍，将影响他能否在首轮表决中获得组阁所需票数。",
+          "source": "RTVE",
+          "url": "https://www.rtve.es/noticias/20261129/resultados-elecciones-2026-cronica-ganador/17336304.shtml",
+          "published_at": "2026-11-29T23:28:00+01:00"
+        },
+        {
+          "title": "经合组织上调今年全球增长预期至3.2%",
+          "summary": "经合组织12月4日在巴黎发布经济展望，将2026年全球增长预期从9月的2.9%上调至3.2%，并预计2027年和2028年均增长3.3%。今年全球商品贸易增量约三分之二来自人工智能相关商品。",
+          "why_it_matters": "经合组织把能源供应再度中断列为近期首要风险。依赖进口能源的经济体仍易受油气运输受阻和价格波动影响。",
+          "source": "经济合作与发展组织",
+          "url": "https://www.oecd.org/en/about/news/speech-statements/2026/12/launch-of-the-oecd-economic-outlook-remarks-by-oecd-secretary-general-mathias-cormann.html",
+          "published_at": "2026-12-04",
+          "published_timezone": "+01:00"
+        },
+        {
+          "title": "印尼警方通报巴布亚骚乱已致62人死亡",
+          "summary": "印度尼西亚国家警察12月4日通报，巴布亚地区连日骚乱已造成62人死亡、69人受伤，其中瓦梅纳有39人死亡。警方估计约1.1万名居民因骚乱离开住所。",
+          "why_it_matters": "瓦梅纳约有8722名居民撤离。印尼警方和地方政府正在登记受影响的居民，协调食品等基本援助。",
+          "source": "ANTARA",
+          "url": "https://www.antaranews.com/berita/5898707/polri-bantu-pemulangan-jenazah-korban-kerusuhan-papua-ke-daerah-asal",
+          "published_at": "2026-12-04T15:52:00+07:00"
+        }
+      ]
+    },
+    {
+      "name": "美国新闻",
+      "items": [
+        {
+          "title": "美国参院未推进撤销留学生停留新规的决议",
+          "summary": "美国参议院12月2日以46票赞成、52票反对，否决推进S.J.Res.213号决议的动议。决议原拟撤销国土安全部将F-1学生和J-1交流访客的入境停留改为最长4年固定期限的规则。",
+          "why_it_matters": "联邦法院已于11月16日撤销该规则。F-1学生和J-1交流访客继续适用按身份有效期（D/S）停留的规定。",
+          "source": "美国参议员迪克·德宾办公室",
+          "url": "https://www.durbin.senate.gov/newsroom/press-releases/senate-republicans-vote-against-durbins-cra-resolution-of-disapproval-regarding-regulation-that-changes-how-international-students-and-journalists-maintain-immigration-status",
+          "published_at": "2026-12-02",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "美国11月非农就业净减6000个",
+          "summary": "美国劳工统计局12月4日公布，11月非农就业净减少6000个，失业率由10月的4.1%降至4.0%。9月和10月的新增就业合计较此前估计下修7.8万个。",
+          "why_it_matters": "全国就业总量基本持平，各行业表现有别。例如快递与信使行业11月减少2.2万个岗位，10月则增加1.8万个。",
+          "source": "美国劳工统计局",
+          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+          "published_at": "2026-12-04T08:30:00-05:00",
+          "next": "2027年1月8日发布12月就业报告。"
+        },
+        {
+          "title": "美国签署联邦能源项目审批改革法",
+          "summary": "特朗普12月3日签署H.R.2347号法案，简化《国家环境政策法》等法律下的联邦许可程序，并扩大联邦对跨州输电的权限。新法要求大型数据中心项目承担新增发电和输电设施成本。",
+          "why_it_matters": "发电和跨州输电项目将按新的时限接受联邦审查，数据中心新增用电带来的额外设施费用由开发商承担。",
+          "source": "白宫",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/",
+          "published_at": "2026-12-03",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "台积电在亚利桑那州动工建设第五座晶圆厂",
+          "summary": "台积电12月4日在亚利桑那州凤凰城为当地第五座先进晶圆厂动工，并公布南园区总体规划。南北园区合计约2000英亩，计划生产4、3、2纳米及A14制程芯片并提供先进封装。",
+          "why_it_matters": "台积电预计，整个扩建项目将在未来数年支持逾1.8万个园区岗位，并带来逾4万个建设岗位。",
+          "source": "台积电",
+          "url": "https://pr.tsmc.com/english/news/3358",
+          "published_at": "2026-12-04",
+          "published_timezone": "-07:00"
+        }
+      ]
+    },
+    {
+      "name": "宾夕法尼亚州新闻",
+      "items": [
+        {
+          "title": "宾州延后因Medicaid工作要求停保的措施",
+          "summary": "宾州人类服务部12月1日宣布参加联邦六个月过渡安排。针对Medicaid扩展计划的新工作申报要求仍于2027年1月1日启动，但在6月30日前，宾州不会仅因未达标而拒保或停保。",
+          "why_it_matters": "Medicaid扩展计划覆盖约70万宾州居民。适用新要求的申请人和参保人仍需回答工作或豁免问题，并按时提交补充材料或续保。",
+          "source": "宾州人类服务部",
+          "url": "https://www.pa.gov/agencies/dhs/newsroom/shapiro-admin-opt-in-to-six-month-hold-harmless-to-help-medicaid",
+          "published_at": "2026-12-01",
+          "published_timezone": "-05:00",
+          "next": "2027年7月1日起，申请或开始续保者若不达标且无豁免，可能失去资格。"
+        },
+        {
+          "title": "宾州与亚马逊和QTS签署数据中心协议",
+          "summary": "宾州环保部12月4日公布与亚马逊和QTS签署的四份具约束力的协议，覆盖三县四处已获地方批准的数据中心项目。两家公司须承担新增供电设施成本，违约可按每天2.5万美元处罚。",
+          "why_it_matters": "亚马逊承诺五年内拨出3亿美元，帮助降低PECO和PPL用户的用电成本，具体使用方式待宾州环保部审查。",
+          "source": "Pennsylvania DEP",
+          "url": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts",
+          "published_at": "2026-12-04",
+          "published_timezone": "-05:00",
+          "next": "亚马逊须在60天内提交3亿美元的使用方案。"
+        },
+        {
+          "title": "联邦法院准许宾州牵头的贷款收费诉讼继续",
+          "summary": "宾州总检察长Dave Sunday于12月2日通报，联邦法院拒绝OneMain Financial终止诉讼的请求。宾州和纽约等13州指控这家分期贷款机构未经借款人充分知情，将保险等自选产品计入贷款。",
+          "why_it_matters": "宾州借款人涉及的附加产品费用将继续由法院审理，参与起诉的各州可在同一法院推进案件。",
+          "source": "宾州总检察长办公室",
+          "url": "https://www.attorneygeneral.gov/taking-action/federal-court-denies-onemain-financials-effort-to-dismiss-multistate-lawsuit-over-hidden-add-ons-pa-led-case-moves-forward/",
+          "published_at": "2026-12-02",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "宾州安排各县测试新版选民登记系统",
+          "summary": "Votebeat于11月30日报道，宾州州务厅已邀请各县选举人员明年2月测试新版SURE系统，7月参加培训。州府以1060万美元委托Civix升级系统，已支出280万美元。",
+          "why_it_matters": "各县将用新版登记选民和发放选票。现有软件已使用逾20年，新系统能否在明年市政选举中启用仍待州务厅决定。",
+          "source": "Votebeat",
+          "url": "https://www.votebeat.org/pennsylvania/2026/11/30/sure-voter-registration-system-upgrade-2027-launch/",
+          "published_at": "2026-11-30T11:00:00+00:00",
+          "next": "2027年2月先由各县试用，7月安排培训。"
+        }
+      ]
+    },
+    {
+      "name": "State College 新闻",
+      "items": [
+        {
+          "title": "I-80 Bellefonte路段12月7日起改道",
+          "summary": "宾州交通部12月3日宣布，承包商将从12月7日起拆除I-80东向161号出口处跨Route 26桥梁的左侧车道。东向直行车辆从159.2英里标处借用西向一侧车道。",
+          "why_it_matters": "东向前往Bellefonte的车辆仍可走右侧车道下匝道。I-99北向转I-80西向的车辆需先走东向到163号出口再转向。",
+          "source": "PennDOT",
+          "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-2/2026/bridge-demolition-at-high-speed-interchange-starts-monday",
+          "published_at": "2026-12-03",
+          "published_timezone": "-05:00",
+          "next": "12月7日开始拆除，施工预计持续约3天。"
+        },
+        {
+          "title": "Spin恢复Penn State校园共享电单车",
+          "summary": "Spin原计划11月30日退出University Park，与Penn State交通服务部协商后撤回决定。校园共享电单车12月1日恢复租赁，车辆分批重新投放。",
+          "why_it_matters": "学生可继续使用Spin应用租车，原有账户和余额有效。分批投放期间，可通过应用查看附近可用车辆。",
+          "source": "Penn State",
+          "url": "https://www.psu.edu/news/finance-and-business/story/spin-e-bikes-return-penn-states-university-park-campus",
+          "published_at": "2026-12-01",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "Penn State教师质疑专业停办征询程序",
+          "summary": "Spotlight PA于12月1日发表对十多名Penn State教师的采访。University Park的摄影专业被列入10月建议停办的47个项目，负责该专业的副教授Keith Shapiro说他事先未被征询，校方则表示曾公开征求意见。",
+          "why_it_matters": "对正在修读或计划申请相关专业的学生，招生和课程的正式变动取决于学校后续审批。",
+          "source": "Spotlight PA",
+          "url": "https://www.spotlightpa.org/statecollege/2026/12/penn-state-academic-cuts-campus-closures-faculty-shared-governance/",
+          "published_at": "2026-12-01",
+          "published_timezone": "-05:00",
+          "next": "校方称将先征询教职员评议会，再由教务长决定。"
+        },
+        {
+          "title": "Centre County两项耐力赛获24万美元州拨款",
+          "summary": "Happy Valley Adventure Bureau于12月3日获宾州共24万美元拨款，用于2027年5月在Centre County举办的两项耐力赛。其中17.5万美元支持Happy Valley半程铁人三项。",
+          "why_it_matters": "跑者可参加从Tussey Mountain出发的25或50公里越野赛。半程铁人三项的13.1英里跑步路线将经过Penn State校园。",
+          "source": "StateCollege.com",
+          "url": "https://www.statecollege.com/articles/local-news/happy-valley-adventure-bureau-awarded-240k-in-state-grants-for-ironman-rothrock-trail-race/",
+          "published_at": "2026-12-04T01:00:00-05:00",
+          "next": "越野赛于2027年5月15日至16日举行，半程铁人三项定于5月23日。"
+        }
+      ]
+    },
+    {
+      "name": "中国新闻",
+      "items": [
+        {
+          "title": "沈海高速福建福鼎段隧道火灾致26人遇难",
+          "summary": "12月5日零时许，一辆重型半挂货车在沈海高速福建福鼎段吉坑隧道起火。宁德应急处置指挥部通报，浓烟致58辆车被困，其中一辆客车上有26人死亡、10人受伤。",
+          "why_it_matters": "10名伤者在医院接受救治。国务院安委会已挂牌督办，福建省成立调查组追查事故原因和责任。",
+          "source": "新华社",
+          "url": "https://www3.xinhuanet.com/politics/20261205/c8fad9044aad4467a33df6b00ca300e2/c.html",
+          "published_at": "2026-12-05T16:05:49+08:00"
+        },
+        {
+          "title": "中国11月制造业PMI回升至49.4%",
+          "summary": "国家统计局和中国物流与采购联合会11月30日公布，11月制造业采购经理指数（PMI）较10月上升0.1个百分点至49.4%，连续两个月低于50%的临界线。",
+          "why_it_matters": "生产指数升至50.5%，新订单指数仍为49.4%。工厂生产活动回升，订单需求尚未同步改善。",
+          "source": "国家统计局",
+          "url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261130_1965955.html",
+          "published_at": "2026-11-30T09:30:00+08:00"
+        },
+        {
+          "title": "中国将对部分腿式机器人实施出口管制",
+          "summary": "商务部和海关总署11月30日发布第63号公告，把符合特定指标的腿式机器人及部分零部件、软件和技术列入出口管制范围。",
+          "why_it_matters": "出口商须向商务主管部门申请许可。属管制范围的货物报关时还须注明两用物项并填写管制编码。",
+          "source": "中国商务部",
+          "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_4eb550b2111c437ba73954be696bd8f9.html",
+          "published_at": "2026-11-30T20:00:00+08:00",
+          "next": "公告自12月29日起施行。"
+        },
+        {
+          "title": "中餐列入联合国教科文组织非遗名录",
+          "summary": "12月1日，联合国教科文组织非遗委员会第21届常会在厦门通过中国申报的中餐项目，范围包括选材、加工、烹调和共享食物等实践。中国列入该组织非遗名录和名册的项目增至46个。",
+          "why_it_matters": "文旅部表示将落实申报时承诺的保护措施，并支持各地举办非遗美食活动。",
+          "source": "新华社",
+          "url": "https://www.news.cn/politics/20261201/c5462fe67ba04977b7459974fed2b07b/c.html",
+          "published_at": "2026-12-01T15:25:36+08:00"
+        }
+      ]
+    },
+    {
+      "name": "深圳新闻",
+      "items": [
+        {
+          "title": "深圳居民医保集中缴费12月31日截止",
+          "summary": "深圳市医保局12月4日提醒，已登记的居民须在12月31日前缴清2026年9至12月过渡期费用。2027年度集中参保缴费同日截止，按期一次缴费可从明年1月1日起享受待遇。",
+          "why_it_matters": "除新生儿等特殊群体外，错过集中参保期或中断参保的居民，参保后有3个月固定等待期。",
+          "source": "深圳市医疗保障局",
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_13097358.html",
+          "published_at": "2026-12-04T16:02:00+08:00"
+        },
+        {
+          "title": "深圳马拉松12月6日沿线道路分段管控",
+          "summary": "深圳交警12月3日公布，12月6日比赛期间将从早上5时30分起，依次管控深南大道、沙河西路、望海路和宝安大道等赛道路段。部分赛前布置和撤场管控安排在4日至6日。",
+          "why_it_matters": "沿线公交会调整，深圳湾公园在沙河西路和望海路的车辆出入口也会关闭。开车可考虑经滨海大道、北环大道等平行道路绕行。",
+          "source": "深圳市公安局交通管理局",
+          "url": "https://szjj.sz.gov.cn/ZWGK/TZGG/GGJG/content/post_13094289.html",
+          "published_at": "2026-12-03",
+          "published_timezone": "+08:00",
+          "next": "赛道将随比赛进程分段恢复通行。"
+        },
+        {
+          "title": "龙坪盐通道北段坪山段公开征求意见",
+          "summary": "深圳市交通运输局12月4日公布约1.51公里的坪山段方案，拟沿锦龙大道建高架快速路、改造下层地面道路，并设一座立交衔接东部过境通道。",
+          "why_it_matters": "坪山、龙岗沿线居民可就交通、环境和日常出行影响，通过通告列出的电话或邮箱提交意见。",
+          "source": "深圳市交通运输局",
+          "url": "https://jtys.sz.gov.cn/zwgk/jtzx/tzgg/content/post_13096289.html",
+          "published_at": "2026-12-04T11:15:00+08:00",
+          "next": "公众意见征询期为公告发布之日起30日。"
+        },
+        {
+          "title": "深圳公布公共数据开放管理办法",
+          "summary": "深圳市政府12月3日公布第372号政府令，规定公共数据分为无条件开放、有条件开放和不予开放三类，由全市统一的门户发布目录及可公开数据。",
+          "why_it_matters": "个人和机构可通过统一门户提出用数需求。有条件开放的数据须申请，相关机构须在收到申请后12个工作日内答复。",
+          "source": "深圳市人民政府",
+          "url": "https://www.sz.gov.cn/zfgb/2026/gb1431/content/post_13092999.html",
+          "published_at": "2026-12-03",
+          "published_timezone": "+08:00",
+          "next": "办法从2027年7月1日起施行。"
+        }
+      ]
+    },
+    {
+      "name": "CS2 游戏资讯",
+      "items": [
+        {
+          "title": "LVG止步新加坡Major，创办人拟停止资助",
+          "summary": "Lynn Vision于11月29日负于Eternal Fire，以0胜3负结束新加坡Major第二阶段。首席执行官SoulJeff随后表示，因战绩起伏和长期亏损，他计划停止支持这支队伍。",
+          "why_it_matters": "教练GUM说现有选手很可能继续组队。队伍将以什么阵容和俱乐部名义参赛仍待确定。",
+          "source": "HLTV",
+          "url": "https://www.hltv.org/news/46100/lynn-vision-ceo-on-pulling-support-for-the-team-they-havent-fulfilled-their-potential",
+          "published_at": "2026-11-29T17:02:00+01:00"
+        },
+        {
+          "title": "新加坡Major已决出五个淘汰赛席位",
+          "summary": "12月5日，新加坡Major第三阶段第四轮中，Vitality以2比0击败NIP，1win以2比1逆转MOUZ，G2以2比0战胜Spirit。三队均以3胜1负晋级，与此前全胜晋级的FURIA和FUT会师八强。",
+          "why_it_matters": "Spirit和MOUZ落入2胜2负组，下一场将直接决定两队能否进入八强。",
+          "source": "Pley.gg",
+          "url": "https://pley.gg/cs2/pgl-major-singapore-2026-live-stage-3-day-4/",
+          "published_at": "2026-12-05",
+          "published_timezone": "+01:00",
+          "next": "12月6日的三场第五轮比赛将产生最后三个八强席位。"
+        },
+        {
+          "title": "13家Major参赛俱乐部要求调整赛事分成",
+          "summary": "HLTV于12月1日披露，NIP、HEROIC、Lynn Vision等13家俱乐部于11月29日致信Valve，要求重议Major赛事道具销售方式，并允许俱乐部与选手自行协商分成。",
+          "why_it_matters": "赛事道具收入关系到俱乐部和选手的收入，签署方希望通过工作组讨论可行调整，包括可让玩家支持战队的新道具。",
+          "source": "HLTV",
+          "url": "https://www.hltv.org/news/46110/13-singapore-major-teams-write-letter-to-valve-over-major-revenue-system-we-believe-the-current-model-is-not-sustainable",
+          "published_at": "2026-12-01T17:50:00+01:00"
+        },
+        {
+          "title": "下届Major欧洲获20席，亚洲减至4席",
+          "summary": "12月1日新加坡Major第二阶段结束后，按Valve的名额分配规则，2027年布宜诺斯艾利斯Major的32席中欧洲获20席，较本届增2席，美洲和亚洲各减1席，分别为8席和4席。",
+          "why_it_matters": "中国战队所在的亚洲区只剩4个邀请席位，具体参赛队伍将依Valve区域排名确定。",
+          "source": "Pley.gg",
+          "url": "https://pley.gg/cs2/europe-20-major-invites-flyquest-mongolz/",
+          "published_at": "2026-12-01",
+          "published_timezone": "+01:00"
+        }
+      ]
+    }
+  ]
+}
