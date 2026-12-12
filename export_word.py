@@ -16,22 +16,37 @@ def labelled(doc, label, text):
     return para
 
 
-def add_source_link(paragraph, label, url):
+def add_link(paragraph, label, *, url=None, anchor=None):
     link = OxmlElement('w:hyperlink')
-    link.set(qn('r:id'), paragraph.part.relate_to(url, RT.HYPERLINK, is_external=True))
-    run = OxmlElement('w:r')
-    props = OxmlElement('w:rPr')
-    color = OxmlElement('w:color'); color.set(qn('w:val'), '006D70'); props.append(color)
-    underline = OxmlElement('w:u'); underline.set(qn('w:val'), 'single'); props.append(underline)
-    run.append(props)
-    text = OxmlElement('w:t'); text.text = label; run.append(text)
-    link.append(run); paragraph._p.append(link)
+    if anchor is not None:
+        link.set(qn('w:anchor'), anchor)
+    else:
+        link.set(qn('r:id'), paragraph.part.relate_to(url, RT.HYPERLINK, is_external=True))
+    run = paragraph.add_run(label)
+    run.font.color.rgb = RGBColor(0x00, 0x6D, 0x70)
+    run.underline = True
+    link.append(run._r)
+    paragraph._p.append(link)
+
+
+def link_section(navigation, heading, index):
+    """Link the first-page section list to a bookmark around the heading text."""
+    anchor = f'Section{index}'
+    navigation.add_run('　')
+    add_link(navigation, heading.text.removesuffix('新闻').strip(), anchor=anchor)
+    start = OxmlElement('w:bookmarkStart')
+    start.set(qn('w:id'), str(index))
+    start.set(qn('w:name'), anchor)
+    end = OxmlElement('w:bookmarkEnd')
+    end.set(qn('w:id'), str(index))
+    heading.runs[0]._r.addprevious(start)
+    heading._p.append(end)
 
 
 def save_docx(data, path):
     day, total = validate(data)
-    title = '每周新闻简报' if data.get('period') == 'weekly' else '每日新闻简报'
-    window = '7天' if data.get('period') == 'weekly' else '24小时'
+    weekly = data.get('period') == 'weekly'
+    title = '每周新闻简报' if weekly else '每日新闻简报'
     doc = Document()
     for border in doc.styles.element.xpath('.//w:pBdr'):
         border.getparent().remove(border)
@@ -41,7 +56,7 @@ def save_docx(data, path):
     section.page_width, section.page_height = Cm(21), Cm(29.7)
     section.top_margin = section.bottom_margin = Cm(1.8)
     section.left_margin = section.right_margin = Cm(2)
-    for name, size in [('Normal', 11), ('Title', 24), ('Heading 1', 15), ('Subtitle', 10)]:
+    for name, size in [('Normal', 11), ('Title', 24), ('Heading 1', 15), ('Heading 2', 12), ('Subtitle', 10)]:
         style = doc.styles[name]
         style.font.name = 'Arial'
         style.font.size = Pt(size)
@@ -51,22 +66,28 @@ def save_docx(data, path):
     doc.styles['Normal'].paragraph_format.space_after = Pt(5)
     doc.styles['Heading 1'].paragraph_format.space_before = Pt(14)
     doc.styles['Heading 1'].paragraph_format.space_after = Pt(6)
+    doc.styles['Heading 2'].paragraph_format.space_before = Pt(0)
+    doc.styles['Heading 2'].paragraph_format.space_after = Pt(2)
     doc.add_paragraph(title, 'Title')
     doc.add_paragraph(f'{day.isoformat()}  纽约日期  共 {total} 条精选', 'Subtitle')
-    doc.add_paragraph(f'本简报汇集生成前{window}内筛选的新闻。外语报道以中文简要译述，点击来源可阅读原始报道。')
+    navigation = None
+    if weekly:
+        doc.add_paragraph('收录生成前7天内的新闻，外语报道以中文译述。点击来源可阅读原文。')
+        navigation = doc.add_paragraph('跳至板块')
+    else:
+        doc.add_paragraph('本简报汇集生成前24小时内筛选的新闻。外语报道以中文简要译述，点击来源可阅读原始报道。')
     v2 = is_v2(data)
     if v2:
         doc.add_heading('本周要点', level=1)
         for point in data['highlights']:
             doc.add_paragraph(point, 'List Number')
-    for block in data['sections']:
-        doc.add_heading(block['name'], level=1)
+    for index, block in enumerate(data['sections'], start=1):
+        heading = doc.add_heading(block['name'], level=1)
+        if navigation is not None:
+            link_section(navigation, heading, index)
         for item in block['items']:
             if v2:
-                head = doc.add_paragraph()
-                head.paragraph_format.keep_with_next = True
-                head.paragraph_format.space_after = Pt(2)
-                run = head.add_run(item['title']); run.bold = True; run.font.size = Pt(12)
+                doc.add_heading(item['title'], level=2)
             summary = doc.add_paragraph(item['summary'])
             summary.paragraph_format.keep_with_next = True
             summary.paragraph_format.keep_together = True
@@ -77,7 +98,7 @@ def save_docx(data, path):
             source = doc.add_paragraph()
             source.paragraph_format.space_after = Pt(10)
             source.paragraph_format.keep_together = True
-            add_source_link(source, source_label(data, item) + ' 阅读原文', item['url'])
+            add_link(source, source_label(data, item) + ' 阅读原文', url=item['url'])
         if block.get('note'):
             doc.add_paragraph(block['note'])
     doc.add_paragraph('概要由 AI 根据所列来源整理，详情以原文为准。')
