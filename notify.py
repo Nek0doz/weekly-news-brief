@@ -1,14 +1,35 @@
 """Send one WeChat template notification; never print credentials or raw HTTP errors."""
+import io
 import json
 import os
+import subprocess
 import sys
-import urllib.error
+import time
 import urllib.parse
 import urllib.request
+import zipfile
 from datetime import datetime, timedelta
+from http.client import HTTPException
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from render import validate
+
+
+def latest_digest():
+    path = max(Path('digests').glob('????-??-??.json'), default=None)
+    if path is None:
+        raise ValueError('No digest available')
+    return path
+
+
+def is_new_issue(before):
+    """Compare against the whole push, not just the last commit or run attempt."""
+    if subprocess.run(['git', 'merge-base', '--is-ancestor', before, 'HEAD']).returncode:
+        return False  # Unknown history, e.g. a force push. Publish without notifying.
+    # A corrected or restored issue already has history before this push.
+    prior = subprocess.check_output(
+        ['git', 'log', '-1', '--format=%H', before, '--', latest_digest().as_posix()])
+    return not prior
 
 
 def request_json(url, payload=None):
@@ -17,7 +38,7 @@ def request_json(url, payload=None):
     try:
         with urllib.request.urlopen(req, timeout=30) as response:
             return json.load(response)
-    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError):
+    except (OSError, HTTPException, ValueError):
         # Request URLs contain access tokens. Never include exception strings.
         raise RuntimeError('Request failed; delivery may be uncertain. Check WeChat before retrying.') from None
 
@@ -49,32 +70,46 @@ def build_payload(data, page_base, openid, template_id):
     }
 
 
+def check_freshness(data):
+    now = datetime.now(ZoneInfo('America/New_York'))
+    generated = datetime.fromisoformat(data['generated_at'])
+    if data['date'] != now.date().isoformat() or not timedelta(0) <= now - generated <= timedelta(hours=6):
+        raise ValueError('Refusing to send an old or future digest')
+
+
+def wait_for_pages(word_url, day):
+    """Only the public, read-only Pages requests are safe to retry."""
+    page = urllib.parse.urlsplit(word_url)
+    if (page.scheme != 'https' or not page.hostname or not page.hostname.endswith('.github.io')
+            or page.username is not None or page.query or page.fragment):
+        raise ValueError('PAGES_URL must be the HTTPS GitHub Pages address')
+    html_url = word_url.removesuffix('.docx') + '.html'
+    for delay in (0, 3, 6, 12):
+        if delay:
+            time.sleep(delay)
+        try:
+            with urllib.request.urlopen(html_url, timeout=10) as response:
+                if (day + '.docx').encode() not in response.read():
+                    continue
+            with urllib.request.urlopen(word_url, timeout=10) as response:
+                with zipfile.ZipFile(io.BytesIO(response.read())) as doc:
+                    if day.encode() in doc.read('word/document.xml'):
+                        return
+        except (OSError, HTTPException, zipfile.BadZipFile, KeyError):
+            continue
+    raise RuntimeError('Published HTML or Word document is not ready. No notification sent.')
+
+
 def main():
     required = ['WECHAT_APP_ID', 'WECHAT_APP_SECRET', 'WECHAT_OPEN_ID', 'WECHAT_TEMPLATE_ID', 'PAGES_URL']
     missing = [key for key in required if not os.environ.get(key)]
     if missing:
         raise ValueError('Missing settings: ' + ', '.join(missing))
-    files = sorted(Path('digests').glob('????-??-??.json'))
-    if not files:
-        raise ValueError('No digest available')
-    data = json.loads(files[-1].read_text(encoding='utf-8'))
-    now = datetime.now(ZoneInfo('America/New_York'))
-    generated = datetime.fromisoformat(data['generated_at'])
-    if data['date'] != now.date().isoformat() or not timedelta(0) <= now - generated <= timedelta(hours=6):
-        raise ValueError('Refusing to send an old or future digest')
+    data = json.loads(latest_digest().read_text(encoding='utf-8'))
+    check_freshness(data)
     payload = build_payload(data, os.environ['PAGES_URL'], os.environ['WECHAT_OPEN_ID'], os.environ['WECHAT_TEMPLATE_ID'])
-    # Only contact the actual Pages host for the public report check.
-    page = urllib.parse.urlsplit(payload['url'])
-    if page.scheme != 'https' or not page.hostname or not page.hostname.endswith('.github.io'):
-        raise ValueError('PAGES_URL must be the HTTPS GitHub Pages address')
-    html_url = payload['url'].removesuffix('.docx') + '.html'
-    with urllib.request.urlopen(html_url, timeout=30) as response:
-        if data['date'] not in response.read().decode('utf-8'):
-            raise ValueError('Published digest is not ready')
-    word_url = payload['url']
-    with urllib.request.urlopen(word_url, timeout=30) as response:
-        if response.read(4) != b'PK\x03\x04':
-            raise ValueError('Published Word document is not ready')
+    wait_for_pages(payload['url'], data['date'])
+    check_freshness(data)
     params = urllib.parse.urlencode({'grant_type': 'client_credential', 'appid': os.environ['WECHAT_APP_ID'], 'secret': os.environ['WECHAT_APP_SECRET']})
     result = request_json('https://api.weixin.qq.com/cgi-bin/token?' + params)
     if not result.get('access_token'):
