@@ -1,0 +1,307 @@
+{
+  "format": 2,
+  "period": "weekly",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T09:06:08-05:00",
+  "highlights": [
+    "美联储加息25个基点，利率升至4%—4.25%",
+    "Penn State五栋教学楼通宵开放至12月18日",
+    "宾州元旦生效的医保投保截止日延至12月22日",
+    "中国部署2027年经济工作，聚焦扩内需和稳就业",
+    "NAVI以2比0击败G2，闯入新加坡Major决赛"
+  ],
+  "sections": [
+    {
+      "name": "世界新闻",
+      "items": [
+        {
+          "title": "乌克兰支持节日停火，俄乌筹备交换战俘",
+          "summary": "乌克兰总统泽连斯基12月11日与特朗普通话后表示，乌方支持节日停火，讨论的日期包括12月24日至26日、12月31日至1月2日及1月6日至8日。乌方称，双方正在筹备开战以来规模最大的战俘交换。",
+          "why_it_matters": "战俘交换若落实，将让部分被拘押人员回家。停火仍在磋商，具体日期有待双方商定。",
+          "source": "乌克兰总统办公室",
+          "url": "https://www.president.gov.ua/en/news/prezidenti-ukrayini-ta-ssha-obgovorili-obmin-polonenimi-i-pr-107789",
+          "published_at": "2026-12-11T23:48:00+02:00"
+        },
+        {
+          "title": "全球月均气温首次较工业化前高逾2°C",
+          "summary": "哥白尼气候变化服务12月11日公布，11月全球平均地表气温为14.53°C，较1850—1900年同月均值高2.05°C，是有记录以来首次出现高出2°C的整月。",
+          "why_it_matters": "强厄尔尼诺叠加长期变暖推高了当月气温。《巴黎协定》的温控目标依据多年平均气温衡量。",
+          "source": "哥白尼气候变化服务",
+          "url": "https://climate.copernicus.eu/november-2026-first-month-over-2degc-above-pre-industrial-levels",
+          "published_at": "2026-12-11",
+          "published_timezone": "+00:00"
+        },
+        {
+          "title": "联合国预计南苏丹870万人将严重缺粮",
+          "summary": "联合国粮农组织、儿童基金会和世界粮食计划署12月10日公布，预计南苏丹2027年4月至7月约870万人面临严重急性粮食不安全，比2026年同期的预测多90万人。",
+          "why_it_matters": "部分营养服务点已因缺资关闭或合并。联合国估计截至2027年6月的一年内，约220万名5岁以下儿童已患或可能患急性营养不良。",
+          "next": "饥荒审查委员会预计12月22日前完成对尼罗尔县的独立审查。",
+          "source": "联合国儿童基金会",
+          "url": "https://www.unicef.org/southsudan/press-releases/record-87-million-people-south-sudan-face-severe-food-insecurity-hunger-and-child",
+          "published_at": "2026-12-10",
+          "published_timezone": "+02:00"
+        },
+        {
+          "title": "巴拉圭风暴后医院因缺水推迟手术",
+          "summary": "12月8日强风暴造成巴拉圭首都亚松森及周边停电、积水。总统佩德罗·阿利亚纳宣布首都和5个省进入30天紧急状态，12月11日圣洛伦索临床医院仍因供水困难暂停择期手术。",
+          "why_it_matters": "医院保留急诊等关键服务，巴拉圭国家癌症研究所的化疗、放疗等治疗已改期。",
+          "source": "ABC Color",
+          "url": "https://www.abc.com.py/nacionales/2026/12/11/sin-agua-ni-energia-estable-asi-funcionan-los-hospitales-a-tres-dias-del-temporal/",
+          "published_at": "2026-12-11T16:11:00-03:00"
+        }
+      ]
+    },
+    {
+      "name": "美国新闻",
+      "items": [
+        {
+          "title": "美联储加息25个基点至4%—4.25%",
+          "summary": "美联储12月9日将联邦基金利率目标区间上调0.25个百分点，至4%—4.25%。联邦公开市场委员会以12票赞成、0票反对通过决议，称通胀仍偏高。",
+          "why_it_matters": "随基准利率调整的信用卡和其他浮动利率借款成本可能上升。",
+          "source": "美联储",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "published_at": "2026-12-09T14:00:00-05:00"
+        },
+        {
+          "title": "美国11月消费者价格同比上涨3.7%",
+          "summary": "美国劳工统计局12月10日公布，11月CPI同比上涨3.7%，季调后环比下降0.1%，10月环比上涨0.4%。11月汽油价格环比下降8.6%，核心CPI环比上涨0.2%。",
+          "why_it_matters": "加油成本下降，买菜和住房成本走势相反，11月家庭食品价格和住房成本指数分别环比上涨0.6%和0.4%。",
+          "source": "美国劳工统计局",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+          "published_at": "2026-12-10T08:30:00-05:00"
+        },
+        {
+          "title": "美国国会通过临时拨款案，送总统签署",
+          "summary": "美国参议院12月11日以82票对14票通过众议院先前通过的 H.R.1520 临时拨款案。法案拟将大部分联邦机构的经费延至2027年3月19日，并为退伍军人事务、军事设施建设和国会提供全年经费。",
+          "why_it_matters": "法案经总统签署生效后，多数联邦机构将获得继续运作所需的经费。",
+          "next": "按法案，多数联邦机构的下一拨款截止日为2027年3月19日。",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74",
+          "published_at": "2026-12-11T17:02:21+00:00"
+        },
+        {
+          "title": "美国联邦法院暂停住房补助资格新规",
+          "summary": "马萨诸塞州联邦地区法院法官布赖恩·墨菲12月11日叫停原定12月14日生效的住房补助新规。新规将取消有任一家庭成员不具资格的住户的联邦住房补助。",
+          "why_it_matters": "诉讼期间，符合资格的家庭成员仍可按原办法领取按人数折算的补助。原告律师援引联邦机构估计，约2万户可能因新规失去补助。",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/trump-administration-housing-lawsuit-mixed-status-649de21f693534fa7839eb653e5d8b6f",
+          "published_at": "2026-12-12T02:06:50+00:00"
+        }
+      ]
+    },
+    {
+      "name": "宾夕法尼亚州新闻",
+      "items": [
+        {
+          "title": "宾州将元旦生效医保投保截止推迟一周",
+          "summary": "宾州官方医保市场 Pennie 于12月11日通报系统故障，将2027年1月1日生效的计划投保截止日从12月15日延至12月22日。",
+          "why_it_matters": "需要元旦起有医保保障的居民多了一周选购计划。12月23日至1月15日选购的计划将于2月1日生效。",
+          "source": "Pennie",
+          "url": "https://agency.pennie.com/pennies-open-enrollment-deadline-has-been-extended-for-2027-coverage-until-december-22/",
+          "published_at": "2026-12-11",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "宾州批准逾2.6亿美元资助521个项目",
+          "summary": "宾州社区和经济发展部12月8日宣布，州融资管理局批准521个项目，资金超过2.6亿美元。其中349个公立学校设施项目获约2.01亿美元。",
+          "why_it_matters": "学校可用拨款更换屋顶、供暖和通风设备。约克县职业技术学校获190万美元用于更换暖通设备。",
+          "source": "Pennsylvania DCED",
+          "url": "https://dced.pa.gov/newsroom/shapiro-administration-invests-more-than-260-million-to-strengthen-pennsylvanias-economy-and-enhance-communities-across-the-commonwealth/",
+          "published_at": "2026-12-08",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "Penn State批准三处校区各以1美元出售",
+          "summary": "Penn State 董事会12月11日批准分别以1美元出售即将关闭的 Fayette、Mont Alto 和 New Kensington 校区，买方均为当地或州级公共机构。",
+          "why_it_matters": "Fayette 和 Mont Alto 已在读的护理学生仍可使用校内场地完成课程，相关安排可持续至2029年春季。",
+          "next": "三处校区开放至2027年春季学期结束。",
+          "source": "Penn State",
+          "url": "https://www.psu.edu/news/administration/story/trustees-approve-sale-penn-state-fayette-mont-alto-and-new-kensington-campus",
+          "published_at": "2026-12-11",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "宾州众议员拟重提公交拨款方案",
+          "summary": "Spotlight PA 12月11日报道，宾州众议院交通委员会主席 Ed Neilson 将重提公共交通拨款方案。上一版拟把现有销售税收入划给公交的比例从4.4%逐年提至6.15%和7.9%，新版本细节待定。",
+          "why_it_matters": "费城和匹兹堡公交用于维持班次的临时资金将在2027年夏季用完，届时仍需新的运营资金来源。",
+          "source": "Spotlight PA",
+          "url": "https://www.spotlightpa.org/news/2026/12/public-transit-funding-pennsylvania-democrats-shapiro-capitol/",
+          "published_at": "2026-12-11",
+          "published_timezone": "-05:00"
+        }
+      ]
+    },
+    {
+      "name": "State College 新闻",
+      "items": [
+        {
+          "title": "Penn State开放五栋教学楼供期末通宵自习",
+          "summary": "Penn State 于12月8日宣布，University Park 的 Boucke、Hammond、Osmond、Thomas 和 Willard 五栋教学楼从12月10日起全天开放，供学生复习。",
+          "why_it_matters": "学生可在 Penn State Map 查找空闲教室。HUB-Robeson Center 同样全天开放。",
+          "next": "五栋教学楼的通宵开放于12月18日23时结束。",
+          "source": "Penn State",
+          "url": "https://www.psu.edu/news/office-physical-plant/story/five-university-park-buildings-remain-open-24-7-finals-week-1",
+          "published_at": "2026-12-08",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "University Park寒假公交减班",
+          "summary": "Penn State 交通服务部12月10日公布寒假安排。CATA 于12月14日至20日按精简班表运行，12月21日至1月10日进一步减班，圣诞节停运。12月24日至1月1日，East、Eisenhower、HUB 和 West 车库向访客免费开放。",
+          "why_it_matters": "留校学生要留意 Red Link 从12月16日起停运、White Loop 从12月21日起停运，两线均停至1月10日。",
+          "next": "CATA 和校内接驳车于1月11日恢复正常班表。",
+          "source": "Penn State Transportation Services",
+          "url": "https://transportation.psu.edu/news/changes-parking-and-transit-services-university-park-during-winter-break",
+          "published_at": "2026-12-10",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "Penn State春季学生停车证1月4日开售",
+          "summary": "Penn State 交通服务部12月9日宣布，University Park 的2027年春季学生停车证从1月4日10时起限量网售，先到先得。一年级学生也可按居住地点购买。",
+          "why_it_matters": "开车返校的学生可提前备好 Penn State 账户和车牌资料。电子停车证绑定车牌，车内无需悬挂牌证。",
+          "source": "Penn State",
+          "url": "https://www.psu.edu/news/finance-and-business/story/spring-student-parking-registration-starts-monday-jan-4",
+          "published_at": "2026-12-09",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "Centre Hall图书馆扩建进入合同谈判",
+          "summary": "Centre County 委员12月8日同意与符合资格的最低报价方谈判，推进总额约176万美元的 Centre Hall 图书馆改扩建。宾州 Keystone 拨款75万美元，其余由图书馆承担。",
+          "why_it_matters": "这项工程将使图书馆面积约翻倍，预计于2027年秋季完工。",
+          "next": "施工合同暂定12月29日提交县委员审议。",
+          "source": "Centre County Gazette",
+          "url": "https://www.statecollege.com/centre-county-gazette/residents-question-proposed-tax-hike/",
+          "published_at": "2026-12-10",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "Penn State与台北科大设英语教学双硕士",
+          "summary": "Penn State 应用语言学系12月11日公布与台北科技大学的双硕士项目。按台北科大学生的示范路径，第一年在台北修18学分，随后用3个学期在 Penn State 修24学分，第三年回台北完成论文。",
+          "why_it_matters": "想从事英语教学的学生可在同一项目中修读两校课程并积累教学实践，毕业获得两校硕士学位。",
+          "next": "首届学生最快于2027年秋季入学。",
+          "source": "Penn State",
+          "url": "https://www.psu.edu/news/liberal-arts/story/applied-linguistics-and-taiwanese-university-partner-masters-program",
+          "published_at": "2026-12-11",
+          "published_timezone": "-05:00"
+        }
+      ]
+    },
+    {
+      "name": "中国新闻",
+      "items": [
+        {
+          "title": "中央经济工作会议把扩内需和稳就业列为重点",
+          "summary": "12月9日至10日，中央经济工作会议在北京部署2027年经济工作，提出实施更加积极的财政政策和适度宽松的货币政策，把扩大内需和就业优先摆在突出位置。",
+          "why_it_matters": "会议提出优化消费品以旧换新政策、完善住房需求支持，并把高校毕业生列为稳就业的重点群体。",
+          "source": "新华社",
+          "url": "https://www.news.cn/politics/20261210/9b680b6d894b41ca8417ce2331720095/c.html",
+          "published_at": "2026-12-10T18:07:12+08:00"
+        },
+        {
+          "title": "中国11月CPI同比上涨0.6%",
+          "summary": "国家统计局12月9日公布，11月居民消费价格指数同比上涨0.6%，涨幅较10月低0.1个百分点，环比由持平转为下降0.2%。核心CPI同比上涨0.8%，涨幅与上月持平。",
+          "why_it_matters": "鲜菜和猪肉分别比上年同月便宜23.6%和9.0%，汽油价格同期上涨23.7%。",
+          "source": "国家统计局",
+          "url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261209_1966047.html",
+          "published_at": "2026-12-09T09:30:00+08:00"
+        },
+        {
+          "title": "中国前11个月货物进出口额增长20.8%",
+          "summary": "海关总署12月8日公布，2026年前11个月，中国货物进出口总额达49.8万亿元人民币。出口28.87万亿元、同比增长18.1%，进口20.93万亿元、增长24.6%。",
+          "why_it_matters": "进口增速比出口快6.5个百分点，前11个月货物贸易顺差为7.94万亿元。",
+          "source": "新华社",
+          "url": "https://www.news.cn/fortune/20261208/261367518e7048bd88002a4ef59ffcdb/c.html",
+          "published_at": "2026-12-08T10:31:00+08:00"
+        },
+        {
+          "title": "京沪高铁首次开行中途不停站列车",
+          "summary": "国铁北京局公布，全国铁路12月28日调图后，北京南至上海虹桥首次开行4列中途不停站的直达列车，最快用时从4小时18分缩短到4小时8分。",
+          "why_it_matters": "京沪旅客可多选52列停站较少的大站快车，这类车次增至141列。调图后部分动车车次编号也会调整。",
+          "next": "新运行图12月28日零时生效，车票12月14日起陆续发售。",
+          "source": "新京报",
+          "url": "https://www.bjnews.com.cn/detail/1796975024129799.html",
+          "published_at": "2026-12-11T15:50:00+08:00"
+        },
+        {
+          "title": "内地与澳门12月14日开通跨境支付通",
+          "summary": "中国人民银行与澳门金融管理局12月11日宣布，内地和澳门将开通人民币、澳门元双向即时转账，首批有10家内地银行和12家澳门银行参加。",
+          "why_it_matters": "两地居民可通过参与银行的手机或网上银行转账，个人对个人转账免手续费。内地汇往澳门的服务时段为7时至23时。",
+          "source": "澳门金融管理局",
+          "url": "https://www.gov.mo/zh-hans/news/957159/?noredirect=zh_hans",
+          "published_at": "2026-12-11T17:30:00+08:00"
+        }
+      ]
+    },
+    {
+      "name": "深圳新闻",
+      "items": [
+        {
+          "title": "香港机场在深圳龙岗启用城市候机楼",
+          "summary": "12月8日，香港国际机场龙岗城市候机楼在龙岗万科广场启用，提供预办登机和航班查询。乘客可在此搭永东跨境巴士直达香港机场。",
+          "why_it_matters": "从龙岗去香港机场乘机，可先在万科广场办理登机。从香港机场返回龙岗的直达巴士车程约90至120分钟。",
+          "source": "深圳市龙岗区政府",
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_13106639.html",
+          "published_at": "2026-12-10T11:30:00+08:00"
+        },
+        {
+          "title": "香港刊宪公布港深西部铁路香港段方案",
+          "summary": "香港特区政府12月11日刊宪公布洪水桥至前海的港深西部铁路香港段方案。全线规划18.1公里，深圳段约10.8公里，拟设深圳湾口岸及前海湾两站。",
+          "why_it_matters": "港府估计开通后从洪水桥到前海约需15分钟。两地以2035年同步开通为目标，香港段仍在勘察设计。",
+          "next": "公众可在2027年2月10日前对香港段方案提出异议。",
+          "source": "香港特区政府",
+          "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100256.htm",
+          "published_at": "2026-12-11T11:07:00+08:00"
+        },
+        {
+          "title": "深圳开通市眼科医院免费接驳巴士",
+          "summary": "深圳市交通运输局12月9日通报，市眼科医院已开通免费接驳环线，停靠侨香地铁站A口、农林地铁站D口和医院北门。",
+          "why_it_matters": "乘地铁2、8号线或7号线就诊，可换低地板巴士到门诊楼。服务时间为7时30分至12时、13时30分至18时，每30分钟一班。",
+          "source": "深圳市交通运输局",
+          "url": "https://jtys.sz.gov.cn/zwgk/jtzx/cxtx/content/post_13105461.html",
+          "published_at": "2026-12-09T16:57:00+08:00"
+        },
+        {
+          "title": "深圳光明区582套公租房开放认租",
+          "summary": "光明区住房和建设局12月10日公布第三批公租房配租，11个小区共582套，面向12月10日18时前已登记为光明区户籍的在册轮候家庭。",
+          "why_it_matters": "符合收入、财产等条件的轮候家庭可在深圳市住建局网站填报意向小区和户型，选房时只能选申报过的房源。",
+          "next": "网上认租截至12月17日18时。",
+          "source": "深圳市光明区住房和建设局",
+          "url": "https://www.szgm.gov.cn/gmzfhjsjcsgx/gkmlpt/content/13/13106/post_13106560.html",
+          "published_at": "2026-12-10",
+          "published_timezone": "+08:00"
+        }
+      ]
+    },
+    {
+      "name": "CS2 游戏资讯",
+      "items": [
+        {
+          "title": "NAVI以2比0击败G2晋级新加坡Major决赛",
+          "summary": "12月12日，NAVI 在新加坡 Major 半决赛以13比9和13比4拿下 Mirage 和 Dust2，两图击败 G2，时隔两年多再进 Major 决赛。",
+          "why_it_matters": "NAVI 将争取队史第三座 Major 冠军，G2 转战季军赛。",
+          "next": "五局三胜的决赛于12月13日纽约时间5时开打。",
+          "source": "HLTV",
+          "url": "https://www.hltv.org/news/46235/navi-beat-g2-to-reach-singapore-major-final",
+          "published_at": "2026-12-12T12:14:00+01:00"
+        },
+        {
+          "title": "Falcons将karrigan和kyousuke移出首发",
+          "summary": "Falcons 于12月9日宣布将 karrigan 和 kyousuke 转为替补。战队在新加坡 Major 第三阶段只赢一场，未能打进淘汰赛。",
+          "why_it_matters": "主教练 zonic 确认 NiKo 将接任场上指挥，战队还需补齐两个首发席位。",
+          "source": "HLTV",
+          "url": "https://www.hltv.org/news/46209/official-falcons-bench-karrigan-and-kyousuke",
+          "published_at": "2026-12-09T18:01:00+01:00"
+        },
+        {
+          "title": "ESL职业联赛第25季改在斯德哥尔摩举行",
+          "summary": "ESL 12月9日宣布，将职业联赛第25季从沙特阿拉伯迁至瑞典斯德哥尔摩的演播室，参赛队伍仍为16支。",
+          "why_it_matters": "参赛队伍将改赴瑞典，ESL 已与 Valve 调整赛事的签证地区设定。观众可按原赛期观赛。",
+          "next": "比赛仍定于2027年3月5日至15日举行。",
+          "source": "ESL Pro Tour",
+          "url": "https://pro.eslgaming.com/tour/2026/12/esl-pro-league-season-25-heads-to-stockholm/",
+          "published_at": "2026-12-09",
+          "published_timezone": "+01:00"
+        }
+      ]
+    }
+  ]
+}
