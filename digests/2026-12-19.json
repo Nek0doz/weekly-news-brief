@@ -1,0 +1,319 @@
+{
+  "format": 2,
+  "period": "weekly",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T09:10:37-05:00",
+  "highlights": [
+    "甘肃会宁5.8级地震致至少62人遇难",
+    "宾州新增两例麻疹相关死亡，累计确诊1961例",
+    "Penn State主校区12月20日举行三场毕业典礼，部分路段封闭",
+    "美国圣诞航班预计12月23日最忙，当天近5万架次",
+    "FURIA以3比1击败NAVI，首夺Major冠军"
+  ],
+  "sections": [
+    {
+      "name": "世界新闻",
+      "items": [
+        {
+          "title": "俄乌两天交换逾2000名战俘",
+          "summary": "12月16日，俄乌在白俄罗斯各释放502名战俘。连同前一天的交换，两天共有逾2000人获释，创2022年俄乌全面战争爆发以来的纪录。",
+          "why_it_matters": "泽连斯基说，部分乌军人员从2022年起就被关押。白俄罗斯安排11辆巴士和16辆救护车送获释人员前往乌克兰边境。",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/russia-ukraine-war-prisoner-exchange-belarus-34d78ab93323acf8ffc1656803792968",
+          "published_at": "2026-12-16T08:13:20+00:00"
+        },
+        {
+          "title": "联合国秘书长遴选陷僵局，安理会拟设临时负责人",
+          "summary": "古特雷斯的任期将于12月31日结束，安理会经过11轮意向投票仍未选出继任者。美联社12月18日援引两名安理会外交官的话称，理事国拟由联合国副秘书长凯瑟琳·波拉德暂时接手。",
+          "why_it_matters": "巴拿马常驻联合国代表说，临时负责人预计先任职两个月，管理日常事务，秘书长遴选将继续。",
+          "next": "安理会拟12月21日再开会确认人选，最终由联合国大会决定。",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/un-secretary-general-caretaker-guterres-cb05abe0f85a96b4f96c03bd8e9c9361",
+          "published_at": "2026-12-18T23:10:54+00:00"
+        },
+        {
+          "title": "欧洲央行加息25个基点，存款利率将升至2.75%",
+          "summary": "欧洲央行12月17日决定把三项关键利率各上调0.25个百分点。受能源价格持续高企影响，央行上调通胀预测，预计2027年欧元区通胀率为3.1%。",
+          "why_it_matters": "欧元区银行向央行借款的成本将提高，主要再融资利率和边际贷款利率将分别升至2.90%和3.15%。",
+          "next": "新利率12月23日生效。",
+          "source": "欧洲央行",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "published_at": "2026-12-17",
+          "published_timezone": "+01:00"
+        },
+        {
+          "title": "日本央行以7票对2票通过加息决定",
+          "summary": "日本央行12月18日决定，将无担保隔夜拆借利率目标从约1.25%升至约1.5%。央行指出，油价上涨、日元贬值等带来的成本压力正在传导至消费端。",
+          "why_it_matters": "金融机构隔夜拆借日元的成本将上升，日本央行向银行提供补充贷款的基准利率也将升至1.75%。",
+          "next": "新利率12月21日生效。",
+          "source": "日本银行",
+          "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+          "published_at": "2026-12-18",
+          "published_timezone": "+09:00"
+        },
+        {
+          "title": "刚果（金）埃博拉疫情累计确诊13392例",
+          "summary": "世卫组织12月18日通报，截至15日，刚果（金）8个省累计确诊13392例埃博拉病例，其中6710人死亡。与12月4日的通报相比，新增842例确诊和501例死亡。",
+          "why_it_matters": "仍有1135人在隔离或接受治疗，部分地区的冲突阻碍救援。北基伍省占过去21天全国新增确诊病例的58.4%。",
+          "source": "世界卫生组织",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+          "published_at": "2026-12-18",
+          "published_timezone": "+01:00"
+        }
+      ]
+    },
+    {
+      "name": "美国新闻",
+      "items": [
+        {
+          "title": "美国圣诞航班预计12月23日最繁忙",
+          "summary": "美国联邦航空局（FAA）12月18日预计，圣诞假期7天内全美航班将超过30.5万架次，是20年来最繁忙的圣诞出行季。12月23日当天预计接近5万架次。",
+          "why_it_matters": "冰雪天气可能打乱寒假行程。FAA 建议乘客去机场前，先向航空公司确认最新航班状态。",
+          "source": "美国联邦航空局",
+          "url": "https://www.faa.gov/newsroom/trumps-transportation-secretary-sean-p-duffy-highlights-busiest-holiday-air-travel-season",
+          "published_at": "2026-12-18",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "特朗普签署拨款法案，联邦政府避免停摆",
+          "summary": "美国总统特朗普12月12日确认已签署国会通过的拨款法案，把多数联邦机构的经费延至2027年3月19日。",
+          "why_it_matters": "联邦机构能继续运作，雇员和办事民众避开了这次经费到期可能造成的停工和服务中断。",
+          "source": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4832564/trump-sign-funding-bill-prevent-government-shutdown/",
+          "published_at": "2026-12-12T14:01:00-05:00"
+        },
+        {
+          "title": "美国入籍申请表新增过去5年社交账号信息",
+          "summary": "美国公民及移民服务局（USCIS）12月17日发布新版 N-400 入籍申请表，要求填写过去5年在 Facebook、X、Instagram 等平台使用过的用户名。",
+          "why_it_matters": "入籍申请人需提前整理用过的账号。USCIS 表示，漏填可能令审核延长或需要进一步核查。",
+          "next": "2027年1月19日起只受理01/30/26版表格，纸质申请以邮戳日期为准。",
+          "source": "USCIS",
+          "url": "https://content.govdelivery.com/accounts/USDHSCIS/bulletins/436ccc5",
+          "published_at": "2026-12-17T15:23:00-05:00"
+        },
+        {
+          "title": "美国参议院以88票对9票通过五年农业法案",
+          "summary": "美国参议院12月18日通过五年期农业法案，拟将部分州开始分担食品补助计划（SNAP）福利成本的时间推迟两年。总统特朗普表示会签署法案。",
+          "why_it_matters": "按现有规定，补助发放错误率达到6%的州将须承担部分费用。若法案生效，这些州可多用两年筹措资金。",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/farm-bill-ethanol-beef-labeling-snap-b66ccf5bf06ad3c5d432c1cedb57c8aa",
+          "published_at": "2026-12-18T15:14:27+00:00"
+        },
+        {
+          "title": "美国单周首次申领失业金人数降至18.1万",
+          "summary": "美国劳工部12月17日公布，截至12月12日当周，季调后首次申领失业金人数较前周减少1.4万，降至18.1万。四周移动平均数减少5250人，降至18.7万。",
+          "why_it_matters": "持续领取补助人数的统计晚一周。截至12月5日当周，仍在领取失业金的有168.3万人，较前周多3万。",
+          "source": "美国劳工部",
+          "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261879.pdf",
+          "published_at": "2026-12-17T08:30:00-05:00"
+        }
+      ]
+    },
+    {
+      "name": "宾夕法尼亚州新闻",
+      "items": [
+        {
+          "title": "宾州新增两例麻疹相关死亡，今年累计11例",
+          "summary": "宾州卫生厅12月16日确认，Lancaster 和 Mifflin 两县各有一名未接种疫苗的居民感染麻疹后死亡。截至当天，全州46个县共确诊1961例，432人住院，11人死亡，其中 Centre County 累计1人死亡。",
+          "why_it_matters": "州卫生厅提醒，有两剂麻腮风疫苗（MMR）接种记录的人无需追加。只打过一剂或找不到记录的成年人可向医生或药剂师咨询。",
+          "source": "宾州卫生厅",
+          "url": "https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-confirms-two-additional-measles-associat",
+          "published_at": "2026-12-16",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "宾州11月失业率降至3.4%，创历史新低",
+          "summary": "宾州劳工与工业厅12月18日公布初步数据，11月季调失业率从3.5%降至3.4%，连续第6个月下降。同期劳动力人数减少1.7万，非农就业岗位增加1300个，达到622.42万个。",
+          "why_it_matters": "过去一年全州净增5.02万个非农岗位，教育和医疗服务业增加2.86万个，占新增岗位的一半以上。",
+          "next": "12月就业数据定于2027年1月22日发布。",
+          "source": "宾州劳工与工业厅",
+          "url": "https://www.pa.gov/agencies/dli/newsroom/pa-unemployment-rate-hits-new-record-low--drops-to-3-4-percent-i",
+          "published_at": "2026-12-18",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "宾州将投入5.25亿美元提前翻修逾600英里道路",
+          "summary": "宾州州长 Shapiro 和交通厅12月16日公布第二轮道路工程，计划在2027年投入5.25亿美元，提前实施52个县的160个项目，涉及600多英里道路。",
+          "why_it_matters": "Dauphin County 的22号公路有至少7英里将从局部修补改为全段重铺，工程还包括修整路基和护栏。",
+          "source": "PennDOT",
+          "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/statewide/2026/160--rapid-deployment-projects--to-pave-over-600-miles-in-52-cou",
+          "published_at": "2026-12-16",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "宾州联合其他12州及华盛顿特区要求改革区域电网",
+          "summary": "12月16日，宾州州长 Shapiro 牵头，联合电网运营商 PJM 服务的全部13州和华盛顿特区，向联邦能源监管委员会提出申诉，要求各州在电网决策中获得正式代表权。",
+          "why_it_matters": "PJM 服务约6700万人。若提议获批，各州监管机构将能直接参与影响电费和供电可靠性的决策。",
+          "source": "宾州州长办公室",
+          "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/gov--shapiro-leads-lawsuit-to-reform-pjm-and-protect-67-million-",
+          "published_at": "2026-12-16",
+          "published_timezone": "-05:00"
+        }
+      ]
+    },
+    {
+      "name": "State College 新闻",
+      "items": [
+        {
+          "title": "Penn State主校区12月20日举行三场毕业典礼",
+          "summary": "12月20日，University Park 的 Bryce Jordan Center 将举行秋季毕业典礼。硕博生场9时30分开始，本科及副学士毕业生按学院分13时和16时30分两场。",
+          "why_it_matters": "典礼大部分时段，Curtin Road 从 University Drive 至 Jordan East 入口封闭。Jordan East 和 Stadium West 提供免费停车。",
+          "source": "Penn State",
+          "url": "https://www.psu.edu/news/campus-life/story/penn-state-celebrate-fall-2026-commencement-ceremonies-dec-17-20",
+          "published_at": "2026-12-14",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "University Park图书馆12月19日起闭馆",
+          "summary": "Penn State 图书馆12月16日公布，University Park 各馆从12月19日起暂停对外开放，2027年1月4日重新开放。多数馆1月11日起采用春季学期时间表。",
+          "why_it_matters": "寒假留校的学生在这段时间需另找自习地点。开学后，主校区各馆还将在1月17日和18日连续闭馆两天。",
+          "source": "Penn State",
+          "url": "https://www.psu.edu/news/university-libraries/story/university-libraries-notes-winter-break-spring-2027-hours-operation",
+          "published_at": "2026-12-16",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "Centre County拟上调县级房产税约33%",
+          "summary": "Centre County 委员12月16日就2027年预算答复居民提问。1.271亿美元的草案拟削减约400万美元开支，并将县级房产税率从7.84‰调至10.44‰，将是2010年以来首次上调。",
+          "why_it_matters": "按房产计税评估值5万美元计算，房主每年将多缴130美元。约33%的涨幅仅涉及房产税中的县税部分。",
+          "next": "县委员定于12月22日表决预算。",
+          "source": "StateCollege.com",
+          "url": "https://www.statecollege.com/articles/local-news/centre-county-residents-commissioners-talk-proposed-tax-increase-spending-cuts-and-oversight-at-qa/",
+          "published_at": "2026-12-17T12:47:00-05:00"
+        },
+        {
+          "title": "Centre County商会承诺出资1万美元保留平价住房",
+          "summary": "StateCollege.com 12月15日报道，Centre County 工商会承诺出资1万美元，帮助市中心的 Arnold Addison Court 申请低收入住房税收抵免。College、Patton 和 Ferguson 三镇也合计承诺1.6万美元。",
+          "why_it_matters": "若获批，东 Beaver 大街120号的公寓可继续为老年人和残障居民提供至少40年的平价住房。",
+          "next": "市镇政府预计申请将于2027年2月截止。",
+          "source": "StateCollege.com",
+          "url": "https://www.statecollege.com/articles/local-news/cbicc-pledges-financial-support-for-addison-court-preservation-effort/",
+          "published_at": "2026-12-15T01:45:00-05:00"
+        }
+      ]
+    },
+    {
+      "name": "中国新闻",
+      "items": [
+        {
+          "title": "甘肃会宁5.8级地震致甘宁两地至少62人遇难",
+          "summary": "12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10公里。新华社报道，截至当天17时20分，甘肃60人、宁夏2人遇难。",
+          "why_it_matters": "严寒和风雪增加了安置难度。甘肃调派67个救护车组和237名紧急医疗救援人员，消防人员为受灾居民搭建帐篷、运送御寒物资。",
+          "source": "新华社",
+          "url": "https://www.news.cn/politics/20261217/7377a07f4d3b46c48aba6a99aef9202c/c.html",
+          "published_at": "2026-12-17T20:20:23+08:00"
+        },
+        {
+          "title": "中国明年起改在零售环节征收小汽车消费税",
+          "summary": "财政部、海关总署、税务总局12月14日宣布，2027年1月1日起，小汽车、摩托车、游艇等5个品目的消费税将从生产或进口环节移至零售环节。小汽车和摩托车税率维持原水平。",
+          "why_it_matters": "在经销商处买新车，消费税由销售方申报。普通纯电动乘用车仍在这项税的征收范围之外。",
+          "source": "新华社",
+          "url": "https://www.news.cn/fortune/20261214/15663eb197a54042a1a9685e96160094/c.html",
+          "published_at": "2026-12-14T22:52:07+08:00"
+        },
+        {
+          "title": "海南入境免签适用国家增至81个",
+          "summary": "国家移民管理局12月17日公告，18日起将尼泊尔、约旦、老挝等20国纳入海南入境免签范围。适用国家公民可持普通护照因旅游、探亲等短期事由在海南免签停留最多30天。",
+          "why_it_matters": "符合条件的外国旅客明年还可经广州白云机场入境，须在24小时内转机赴海南，中转期间只能在广州市内活动。",
+          "next": "广州中转政策于2027年2月1日生效。",
+          "source": "国家移民管理局",
+          "url": "https://www.nia.gov.cn/n741440/n741542/c1832135/content.html",
+          "published_at": "2026-12-17",
+          "published_timezone": "+08:00"
+        },
+        {
+          "title": "中国11月规模以上工业增加值同比增长4.6%",
+          "summary": "国家统计局12月15日公布，11月全国规模以上工业增加值环比增长0.31%、同比增长4.6%。其中高技术制造业同比增长18.3%，比整体快13.7个百分点。",
+          "why_it_matters": "设备制造业中，3D打印设备产量同比增长75.3%，工业机器人增长17.2%。锂离子电池产量也增长了27.7%。",
+          "source": "国家统计局",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html",
+          "published_at": "2026-12-15T10:00:00+08:00"
+        },
+        {
+          "title": "星河动力完成火鸟六号垂直回收试验",
+          "summary": "12月18日，星河动力的火鸟六号验证箭在东风商业航天创新试验区完成垂直起降试验，落点精度为1.72米。",
+          "why_it_matters": "这次试验验证了智神星一号火箭第一级垂直回收的关键技术，团队还可用验证箭测试回收后的维护和检修流程。",
+          "source": "新华社",
+          "url": "https://www.news.cn/photo/20261218/9f9b7c10126941b4981f161b0cccaa51/c.html",
+          "published_at": "2026-12-18T17:59:33+08:00"
+        }
+      ]
+    },
+    {
+      "name": "深圳新闻",
+      "items": [
+        {
+          "title": "南山半马期间深南大道等路段分时管控",
+          "summary": "深圳交警12月16日通告，海德三道部分路段19日10时起分方向管控。20日5时30分起，望海路、沙河西路、深南大道的比赛路段双向管控，随赛事进度分段恢复。",
+          "why_it_matters": "深圳湾公园沿沙河西路和望海路的车辆出入口将关闭，停车预约暂停。交警建议绕行北环大道、滨海大道或南海大道。",
+          "source": "深圳市公安局交通管理局",
+          "url": "https://szjj.sz.gov.cn/szsgajjtjcjwzgkml/szsgajjtjcjwzgkml/seztfw/jtly/wyk/content/post_13113693.html",
+          "published_at": "2026-12-16",
+          "published_timezone": "+08:00"
+        },
+        {
+          "title": "深圳将电动自行车号牌有效期定为5年",
+          "summary": "深圳市政府12月15日公布《深圳市电动自行车管理规定》，号牌从登记之日起有效5年。符合强制性国家标准的车辆，车主可在到期前90天内申请延期，每次延长2年。",
+          "why_it_matters": "办理变更登记后仍沿用号牌原有效期。到期未申请延期的号牌将由交管部门注销。",
+          "next": "新规自2027年1月15日起施行。",
+          "source": "深圳市人民政府",
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zcfg/content/post_13112454.html",
+          "published_at": "2026-12-15T15:00:00+08:00"
+        },
+        {
+          "title": "深圳前海移民事务服务中心启用",
+          "summary": "深圳市公安局等三部门共建的前海移民事务服务中心12月14日在南山区梦海大道5073号前海国际人才港5楼启用，提供62项出入境证件服务和33项生活配套服务。",
+          "why_it_matters": "来深圳工作的外国人可在同一地点提交一套材料，同时申请工作许可和工作类居留许可。",
+          "source": "深圳市公安局",
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_13117652.html",
+          "published_at": "2026-12-18T15:40:00+08:00"
+        },
+        {
+          "title": "深圳福田要求小型工程短期工离场时结清工资",
+          "summary": "福田区12月18日公布深圳首份针对限额以下小型工程的欠薪治理指引，要求合同单列人工费金额、比例和拨付周期，短期工和日结工离场时同步结算工资。",
+          "why_it_matters": "装修等项目完工后，施工单位须提交无欠薪说明。物业须拿到工资结算核销回执，才能退还装修押金。",
+          "source": "深圳市福田区政府",
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_13118325.html",
+          "published_at": "2026-12-18T10:24:00+08:00"
+        }
+      ]
+    },
+    {
+      "name": "CS2 游戏资讯",
+      "items": [
+        {
+          "title": "FURIA以3比1击败NAVI，首夺CS2 Major冠军",
+          "summary": "12月13日，FURIA 在新加坡 Major 决赛先以13比5、13比7拿下 Dust2 和 Ancient。NAVI 在 Inferno 扳回一图，FURIA 随后以13比4赢下 Cache，锁定冠军。",
+          "why_it_matters": "FalleN 拿到个人第三座 Major 奖杯，与上次夺冠相隔3808天，刷新两次夺冠间隔最长的纪录。队友 molodoy 获赛事 MVP。",
+          "source": "HLTV",
+          "url": "https://www.hltv.org/news/46243/furia-crowned-pgl-major-singapore-champions-with-3-1-victory-over-navi",
+          "published_at": "2026-12-13T15:54:00+01:00"
+        },
+        {
+          "title": "Valve修复Cache和Mirage的A点缝隙",
+          "summary": "Valve 12月16日更新 CS2，修复 Cache 的A点弹药箱缝隙，以及 Mirage 的A点缝隙和子弹穿透问题。Inferno 也调整了地图可见性和井盖下方的投掷物碰撞。",
+          "why_it_matters": "在这两张地图防守或进攻A点时，玩家无法再从已修复的细缝观察对手。Inferno 的调整则针对部分场景物体消失的问题。",
+          "source": "Valve",
+          "url": "https://store.steampowered.com/news/app/730/view/697658505892463122?l=english",
+          "published_at": "2026-12-16T18:09:00-05:00"
+        },
+        {
+          "title": "BLAST确定2028年在拉斯维加斯举办Major",
+          "summary": "BLAST 确认，2028年第二场 CS2 Major 将于11月17日至12月3日在拉斯维加斯举行。淘汰赛安排在运动家队规划有3.3万个座位的新棒球场。",
+          "why_it_matters": "这是继2025年奥斯汀站之后，BLAST 再次把 Major 带到美国，也是北美第五次举办这项赛事。",
+          "source": "HLTV",
+          "url": "https://www.hltv.org/news/46272/blast-to-run-2028-major-in-las-vegas",
+          "published_at": "2026-12-18T04:43:00+01:00"
+        },
+        {
+          "title": "GamerLegion与前指挥Snax正式分手",
+          "summary": "GamerLegion 12月17日宣布与 Snax 结束合作。他在第二次效力期间带队获得 IEM 亚特兰大站亚军，战队无缘新加坡 Major 后，他于10月转为替补。",
+          "why_it_matters": "Snax 现在可以自由签约其他战队。接替他的 shalfey 已随队拿到 RLG Tesla Cup 亚军。",
+          "source": "HLTV",
+          "url": "https://www.hltv.org/news/46275/gamerlegion-bid-farewell-to-snax",
+          "published_at": "2026-12-17T19:50:00+01:00"
+        }
+      ]
+    }
+  ]
+}
