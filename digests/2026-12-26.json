@@ -1,0 +1,281 @@
+{
+  "format": 2,
+  "period": "weekly",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T09:12:44-05:00",
+  "highlights": [
+    "宾州收费高速1月3日起涨价3.5%",
+    "中美同意将吉隆坡经贸安排延至2027年7月10日",
+    "State College明年垃圾清运费上调15%",
+    "俄乌首轮48小时节日停火结束后，基辅再遭空袭，大片城区停水停电",
+    "12月28日起，福田往返香港西九龙高铁高峰期约5分钟一班"
+  ],
+  "sections": [
+    {
+      "name": "世界新闻",
+      "items": [
+        {
+          "title": "俄乌圣诞停火结束后，基辅再遭俄军空袭",
+          "summary": "俄乌首轮48小时节日停火结束约一小时后，基辅市长于12月26日凌晨通报俄军袭击。他说，袭击造成14人受伤，其中1人送医后死亡。",
+          "why_it_matters": "基辅大片城区停水停电，乌方称供暖设施也遭到袭击。",
+          "next": "另两轮停火计划于12月31日至1月2日及1月6日至8日实施。",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+          "published_at": "2026-12-26T00:10:00-05:00"
+        },
+        {
+          "title": "芬兰称击落的飞行物很可能是俄军巡航导弹",
+          "summary": "芬兰总统斯图布12月25日说，芬军23日击落的飞行物极可能是带有炸药的俄罗斯 Kh-101 巡航导弹，目前没有迹象显示俄方蓄意攻击芬兰。",
+          "why_it_matters": "芬兰外交部已召见俄罗斯大使要求解释，北约和欧盟领导人也谴责了这次领空事件。",
+          "source": "TIME",
+          "url": "https://time.com/article/2026/12/25/finland-russia-missile/",
+          "published_at": "2026-12-25T16:43:00+00:00"
+        },
+        {
+          "title": "《卫报》调查称加沙物资运输连续七个月未达标",
+          "summary": "《卫报》12月24日援引以军数据报道，5月至11月底进入加沙的援助及商业物资没有一周达到协议规定的4200车。以方主管机构称数据不准确，未说明具体错误。",
+          "why_it_matters": "塑料水管等物资入境受限，安置点难以重建供水管网，只能继续用卡车运送饮用水。",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
+          "published_at": "2026-12-24T05:28:00-05:00"
+        },
+        {
+          "title": "日本内阁通过151.66万亿日元预算草案",
+          "summary": "日本内阁12月25日通过2027财年预算草案，一般会计预算总额约151.66万亿日元，其中新增约7.91万亿日元用于推动国内投资。",
+          "why_it_matters": "社会保障支出拟增至创纪录的40.89万亿日元，护理服务报酬拟上调3.71%，用于支持护理人员加薪。",
+          "source": "FNN",
+          "url": "https://www.fnn.jp/articles/-/1178689",
+          "published_at": "2026-12-25T12:27:00+09:00"
+        },
+        {
+          "title": "尼泊尔将8月洪灾死亡人数上调至4568人",
+          "summary": "尼泊尔灾害管理部门12月24日公布，8月洪灾后失踪的至少541人已依法宣告死亡，包括38名外国人，遇难总人数升至4568人。",
+          "why_it_matters": "家属可据此取得死亡证明，申请政府补助、办理保险理赔和财产申索。",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568",
+          "published_at": "2026-12-24",
+          "published_timezone": "+03:00"
+        }
+      ]
+    },
+    {
+      "name": "美国新闻",
+      "items": [
+        {
+          "title": "圣诞风暴扰乱美国航空，逾2000架次延误",
+          "summary": "《时代》杂志12月25日下午援引 FlightAware 数据报道，圣诞节当天全美已有逾2000架次航班延误、约400架次取消。",
+          "why_it_matters": "24日上午，纽约地区的肯尼迪、拉瓜迪亚和纽瓦克三座机场一度要求飞往当地的航班暂缓起飞，影响转机。",
+          "source": "TIME",
+          "url": "https://time.com/article/2026/12/25/storm-disrupts-christmas-travel/",
+          "published_at": "2026-12-25T19:57:00+00:00"
+        },
+        {
+          "title": "美国11月PCE物价同比涨3.8%，环比涨幅回落",
+          "summary": "美国经济分析局12月23日公布，11月个人消费支出（PCE）价格指数同比上涨3.8%，环比涨幅从10月的0.3%降至0.1%。剔除食品和能源后，核心PCE价格指数同比上涨3.4%。",
+          "why_it_matters": "按整体PCE指数折算，去年11月平均花100美元买到的商品和服务，今年同期约需103.80美元。",
+          "next": "12月数据将于2027年1月28日美东时间上午8时30分公布。",
+          "source": "美国经济分析局",
+          "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+          "published_at": "2026-12-23T08:30:00-05:00"
+        },
+        {
+          "title": "特朗普签署五年期农业法案",
+          "summary": "特朗普12月23日签署《2026年农业、食品与国家安全法》，将全年销售含15%乙醇的汽油（E15）写入法律，并放宽肉类跨州销售限制。",
+          "why_it_matters": "美国农场可把通过州级检验的肉类直接网售给外州消费者。",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/",
+          "published_at": "2026-12-23",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "美国第三季度实际GDP年化增速维持4.3%",
+          "summary": "美国经济分析局12月23日公布第三次估算，第三季度实际GDP环比折合年率增长4.3%，与第二次估算持平，高于第二季度的2.2%。",
+          "why_it_matters": "信息业和耐用品制造业对增长贡献最大。此次上调投资和出口估值，抵消了消费支出下修的影响。",
+          "next": "2027年1月28日将公布第四季度及全年GDP初值。",
+          "source": "美国经济分析局",
+          "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+          "published_at": "2026-12-23T08:30:00-05:00"
+        }
+      ]
+    },
+    {
+      "name": "宾夕法尼亚州新闻",
+      "items": [
+        {
+          "title": "宾州收费高速1月3日起涨价3.5%",
+          "summary": "宾州收费公路委员会12月22日确认，新费率从2027年1月3日零时01分生效。按里程和路段计费时，每英里从7.3美分涨至7.5美分，每段固定费从1.13美元涨至1.17美元。",
+          "why_it_matters": "寒假走 PA Turnpike 返校，实际涨幅取决于路线。上月开通的 Mon/Fayette 新路段不涨价。",
+          "source": "Pennsylvania Turnpike Commission",
+          "url": "https://www.paturnpike.com/media-center/news-and-media/details/2026/12/23/2027-pa-turnpike-toll-schedule-goes-into-effect-jan.-3",
+          "published_at": "2026-12-22",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "宾州今年麻疹确诊病例突破2000例",
+          "summary": "宾州卫生厅12月23日通报，21日以来新增34例麻疹确诊病例，今年累计2018例，涉及46个县。全州累计456人住院、11人因麻疹相关原因死亡。",
+          "why_it_matters": "州卫生厅建议，只接种过一剂麻腮风疫苗（MMR）或找不到接种记录的成年人，向医生或药师咨询是否需要接种。",
+          "source": "Pennsylvania Department of Health",
+          "url": "https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-provides-statewide-update-on-measles-out26",
+          "published_at": "2026-12-23",
+          "published_timezone": "-05:00"
+        },
+        {
+          "title": "宾州所在电网远期容量缺口扩大至1.63万兆瓦",
+          "summary": "PJM 12月22日公布，2029至2030供电年度拍卖共采购131,466兆瓦容量，比可靠供电所需水平少16,313兆瓦，缺口超过前两次拍卖各自的两倍。",
+          "why_it_matters": "PJM 预计正常用电需求仍能满足，但若缺口持续，电网在高峰期保障供电的难度会增加。",
+          "source": "PJM Inside Lines",
+          "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/",
+          "published_at": "2026-12-22",
+          "published_timezone": "-05:00"
+        }
+      ]
+    },
+    {
+      "name": "State College 新闻",
+      "items": [
+        {
+          "title": "State College明年垃圾清运费上调15%",
+          "summary": "State College 市议会12月21日晚通过总额7220万美元的2027年预算，市级房产税率上调12%，垃圾清运费上调15%。",
+          "why_it_matters": "独栋住宅的路边清运费每半年从265.50美元涨至305.33美元，一年多付79.66美元。公寓费用取决于服务类型。",
+          "source": "StateCollege.com",
+          "url": "https://www.statecollege.com/articles/local-news/state-college-council-approves-2027-budget-tax-increase/",
+          "published_at": "2026-12-22T00:20:00-05:00"
+        },
+        {
+          "title": "Centre County时隔17年上调县级房产税",
+          "summary": "12月22日，Centre County 委员会以2票对1票通过2027年预算，县级房产税率上调33%，每1000美元评估值征收10.44美元。",
+          "why_it_matters": "按5万美元的评估值中位数计算，每年多缴约130美元。县方估算，单算这次县税上调，房产税总账单平均增加约3.6%。",
+          "source": "StateCollege.com",
+          "url": "https://www.statecollege.com/articles/local-news/in-split-vote-centre-county-commissioners-approve-first-tax-increase-since-2010/",
+          "published_at": "2026-12-22T17:27:00-05:00"
+        },
+        {
+          "title": "Centre County检方通报3起疑涉分心驾驶的致死车祸",
+          "summary": "据12月23日报道，Centre County 检察官 Bernie Cantorna 表示，检方正办理3起涉嫌使用手机导致分心驾驶的致死车祸案。他呼吁司机出发前设好导航、关闭手机通知。",
+          "why_it_matters": "宾州今年已结束为期一年的警告期。等红灯或堵车时，司机也不能手持使用手机。",
+          "source": "StateCollege.com",
+          "url": "https://www.statecollege.com/articles/local-news/amid-fatal-distracted-driving-cases-centre-county-da-urges-residents-to-be-safe-behind-the-wheel-this-holiday-season/",
+          "published_at": "2026-12-23T05:30:00-05:00"
+        },
+        {
+          "title": "PSU有12支校队的国际球员占比或超拟议上限",
+          "summary": "国会通过的大学体育法案拟对每支校队设置20%的国际球员上限。StateCollege.com 12月20日按球员家乡估算，Penn State 的31支校队中有12支超过这一比例，男网达70%，男篮达50%。",
+          "why_it_matters": "即使全校合计仅约13.8%，部分校队仍可能要调整海外招募人数。实际适用人数取决于球员的法定身份。",
+          "next": "国会通过的文本将限额生效日期定为2029年7月1日。",
+          "source": "StateCollege.com",
+          "url": "https://www.statecollege.com/articles/penn-state-sports/which-penn-state-sports-teams-exceed-the-pcsas-20-international-roster-limit/",
+          "published_at": "2026-12-20T20:31:00-05:00"
+        }
+      ]
+    },
+    {
+      "name": "中国新闻",
+      "items": [
+        {
+          "title": "中美同意将吉隆坡经贸安排延长半年",
+          "summary": "商务部12月24日宣布，中美双方同意把吉隆坡经贸磋商确定的相关措施从2027年1月10日延长至7月10日。",
+          "why_it_matters": "涉及这些措施的进出口企业安排明年上半年订单时，可按延长后的期限规划交货。",
+          "next": "双方将按各自国内程序公布落实延期的公告。",
+          "source": "商务部",
+          "url": "https://www.mofcom.gov.cn/xwfb/rcxwfb/art/2026/art_ad459360529c4a17ac03431e17383c3c.html",
+          "published_at": "2026-12-24T12:24:00+08:00"
+        },
+        {
+          "title": "国家医保局明确跨年CAR-T治疗药费报销条件",
+          "summary": "国家医保局12月24日明确，新纳入医保的CAR-T药物只要在2027年1月1日新版目录生效后回输，并按谈判确定的支付标准结算，医保基金就可按规定支付药费。",
+          "why_it_matters": "年底前已完成细胞采集的参保患者，仍可按回输日期和结算标准核对报销资格。",
+          "source": "国家医保局",
+          "url": "https://www.nhsa.gov.cn/art/2026/12/25/art_14_23757.html",
+          "published_at": "2026-12-25",
+          "published_timezone": "+08:00"
+        },
+        {
+          "title": "中国公布2027年八次航天飞行任务",
+          "summary": "中国载人航天工程办公室12月24日公布明年8次飞行任务安排。嫦娥七号将探测月球南极，揽月一号将试验月面着陆和起飞，梦舟一号计划进行首次无人飞行。",
+          "why_it_matters": "揽月一号将验证着陆器在月面降落后能否再次起飞，这是航天员未来从月面返回的关键环节。",
+          "source": "新华社",
+          "url": "https://www.news.cn/politics/20261224/e1b7ed9aaea440b4b351326a3c541255/c.html",
+          "published_at": "2026-12-24T19:44:42+08:00"
+        },
+        {
+          "title": "刑事诉讼法修正草案拟扩大法律援助范围",
+          "summary": "全国人大常委会法工委12月24日介绍，刑事诉讼法修正草案二审稿拟将法律援助辩护进一步扩展至二审和审判监督程序。",
+          "why_it_matters": "按草案，法院在审理这两类案件时，可依法通知法律援助机构为被告人指派辩护律师。",
+          "next": "全国人大常委会拟在12月28日至31日的会议上审议草案。",
+          "source": "新华社",
+          "url": "https://www.news.cn/legal/20261224/619e5d10a4ac41448e80754889d74d06/c.html",
+          "published_at": "2026-12-24T20:52:11+08:00"
+        }
+      ]
+    },
+    {
+      "name": "深圳新闻",
+      "items": [
+        {
+          "title": "福田往返西九龙高铁28日起高峰约5分钟一班",
+          "summary": "深圳市口岸办12月21日公布，12月28日广深港高铁调图后，福田与香港西九龙之间每天7时至23时每小时都有车，高峰期约5分钟一班。",
+          "why_it_matters": "经西九龙往返深圳的旅客在早晚时段也有车可选，两站间的假期加班车将开到2027年1月3日。",
+          "source": "深圳市口岸办",
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_13121115.html",
+          "published_at": "2026-12-21T17:22:00+08:00"
+        },
+        {
+          "title": "深圳边检预计27日下午迎来返港高峰",
+          "summary": "深圳边检总站预计，12月27日15时至24时是港澳居民出境高峰，客流将集中在皇岗、福田、罗湖、深圳湾、莲塘和西九龙站6个口岸。",
+          "why_it_matters": "27日从深圳去香港机场赶晚班机的旅客，可提前过关，给排队和换乘留出时间。",
+          "source": "深圳市口岸办",
+          "url": "https://ka.sz.gov.cn/xxgk/qt/zyts/content/post_13123727.html",
+          "published_at": "2026-12-22T17:46:00+08:00"
+        },
+        {
+          "title": "深圳首批选出69个重点专科和15个专病中心",
+          "summary": "深圳市卫健委12月25日公布首批遴选结果，覆盖25家市属、区属医院。专病中心将整合多科室诊疗，并配备个案管理师跟进治疗。",
+          "why_it_matters": "以肿瘤患者为例，手术、放化疗和出院后的康复可由同一中心协调，减少在不同科室之间往返。",
+          "next": "深圳计划在2027年底前完成100个重点专科和30个专病中心的布局。",
+          "source": "深圳市卫生健康委",
+          "url": "https://wjw.sz.gov.cn/wzx/content/post_13128598.html",
+          "published_at": "2026-12-25T08:59:00+08:00"
+        }
+      ]
+    },
+    {
+      "name": "CS2 游戏资讯",
+      "items": [
+        {
+          "title": "BC.Game以2比0击败TYLOO，夺得极限之地冠军",
+          "summary": "12月20日，BC.Game 在上海举行的极限之地亚洲公开赛决赛中以13比2拿下 Inferno，再以13比8赢下 Cache。s1mple 两图平均评分达2.09。",
+          "why_it_matters": "据 HLTV 赛后统计，亚军 TYLOO 的 Valve 全球排名（VRS）上升22位，来到第48名。",
+          "source": "HLTV",
+          "url": "https://www.hltv.org/news/46290/bcgame-dominate-tyloo-to-win-zowie-extremesland-asia-open",
+          "published_at": "2026-12-20T13:05:00+01:00"
+        },
+        {
+          "title": "TYLOO将主力狙击手Jee调至替补",
+          "summary": "TYLOO 12月24日宣布，将担任首发两年半的狙击手 Jee 调至替补。这是继 Moseyuh 转入替补名单后，战队在本次休赛期的第二次调整。",
+          "why_it_matters": "TYLOO 公布的阵容只剩3名正式首发和试训中的 L1haNg，新主狙人选仍待公布。",
+          "source": "HLTV",
+          "url": "https://www.hltv.org/news/46307/tyloo-bench-jee",
+          "published_at": "2026-12-24T11:04:00+01:00"
+        },
+        {
+          "title": "Spirit将zont1x移出首发阵容",
+          "summary": "Spirit 12月25日宣布调整阵容，21岁的乌克兰选手 zont1x 再次离开首发。他今年的 HLTV 平均评分从去年的1.08降至0.98。",
+          "why_it_matters": "Spirit 的首发名单暂时只剩 magixx、donk、sh1ro 和 tN1R，俱乐部尚未公布第五人。",
+          "source": "HLTV",
+          "url": "https://www.hltv.org/news/46312/spirit-bench-zont1x",
+          "published_at": "2026-12-25T16:09:00+01:00"
+        },
+        {
+          "title": "StarSeries第21季线下赛落地中国",
+          "summary": "StarLadder 12月23日宣布，2027年10月21日至24日将在中国举办8队线下赛，总奖金150万美元，决赛采用五局三胜制。",
+          "why_it_matters": "7个正赛席位按 Valve 全球排名直邀，剩下1席由封闭预选赛决出。公开预选赛不限队数，使用欧洲服务器。",
+          "next": "2027年8月2日发放邀请，9月7日至8日举行公开预选赛。",
+          "source": "StarLadder",
+          "url": "https://starladder.com/en/news/starladder-announces-starseries-season-21-season-overview-format-and-prize-pool",
+          "published_at": "2026-12-23",
+          "published_timezone": "+02:00"
+        }
+      ]
+    }
+  ]
+}
